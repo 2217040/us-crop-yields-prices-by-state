@@ -62,6 +62,7 @@ Arkansas,AR,Cotton,2025,8,monthly,0.582,$/lb,0.571,https://greenmatrix.digital/p
 Arkansas,AR,Cotton,2025,,marketing-year average,0.625,$/lb,,https://greenmatrix.digital/prices/ar/cotton/
 Arkansas,AR,Cotton,2026,1,monthly,0.621,$/lb,0.606,https://greenmatrix.digital/prices/ar/cotton/
 Arkansas,AR,Cotton,2026,2,monthly,0.588,$/lb,0.596,https://greenmatrix.digital/prices/ar/cotton/
+Arkansas,AR,Cotton,2026,10,monthly,0.767,$/lb,0.766,https://greenmatrix.digital/prices/ar/cotton/
 Arkansas,AR,Soybeans,2020,1,monthly,8.95,$/bu,8.84,https://greenmatrix.digital/prices/ar/soybeans/
 Arkansas,AR,Soybeans,2020,2,monthly,8.75,$/bu,8.6,https://greenmatrix.digital/prices/ar/soybeans/
 Arkansas,AR,Soybeans,2020,3,monthly,8.5,$/bu,8.47,https://greenmatrix.digital/prices/ar/soybeans/
@@ -139,6 +140,7 @@ Arkansas,AR,Soybeans,2026,5,monthly,12,$/bu,11.6,https://greenmatrix.digital/pri
 Arkansas,AR,Soybeans,2026,7,monthly,11.2,$/bu,11.6,https://greenmatrix.digital/prices/ar/soybeans/
 Arkansas,AR,Soybeans,2026,8,monthly,11.9,$/bu,12.1,https://greenmatrix.digital/prices/ar/soybeans/
 Arkansas,AR,Soybeans,2026,9,monthly,11.9,$/bu,12.2,https://greenmatrix.digital/prices/ar/soybeans/
+Arkansas,AR,Soybeans,2026,10,monthly,12,$/bu,11.8,https://greenmatrix.digital/prices/ar/soybeans/
 Arkansas,AR,Wheat,2020,6,monthly,5.5,$/bu,4.57,https://greenmatrix.digital/prices/ar/wheat/
 Arkansas,AR,Wheat,2020,,marketing-year average,5.44,$/bu,,https://greenmatrix.digital/prices/ar/wheat/
 Arkansas,AR,Wheat,2021,6,monthly,6.3,$/bu,6.23,https://greenmatrix.digital/prices/ar/wheat/
@@ -255,11 +257,11 @@ Colorado,CO,Corn,2025,6,monthly,4.74,$/bu,4.47,https://greenmatrix.digital/price
 Colorado,CO,Corn,2025,7,monthly,4.54,$/bu,4.29,https://greenmatrix.digital/prices/co/corn/
 Colorado,CO,Corn,2025,8,monthly,4.42,$/bu,3.96,https://greenmatrix.digital/prices/co/corn/
 Colorado,CO,Corn,2025,9,monthly,4.33,$/bu,4,https://greenmatrix.digital/prices/co/corn/
-Colorado,CO,Corn,2025,10,monthly,4.54,$/bu,3.93,https://greenmatrix.digital/prices/co/corn/
-Colorado,CO,Corn,2025,11,monthly,4.27,$/bu,3.98,https://greenmatrix.digital/prices/co/corn/
-Colorado,CO,Corn,2025,12,monthly,4.23,$/bu,4.1,https://greenmatrix.digital/prices/co/corn/
-Colorado,CO,Corn,2025,,marketing-year average,4.4,$/bu,,https://greenmatrix.digital/prices/co/corn/
-Colorado,CO,Corn,2026,1,monthly,4.39,$/bu,4.12,https://greenmatrix.digital/prices/co/corn/
+Colorado,CO,Corn,2025,10,monthly,4.18,$/bu,3.93,https://greenmatrix.digital/prices/co/corn/
+Colorado,CO,Corn,2025,11,monthly,4.22,$/bu,3.98,https://greenmatrix.digital/prices/co/corn/
+Colorado,CO,Corn,2025,12,monthly,4.14,$/bu,4.1,https://greenmatrix.digital/prices/co/corn/
+Colorado,CO,Corn,2025,,marketing-year average,4.37,$/bu,,https://greenmatrix.digital/prices/co/corn/
+Colorado,CO,Corn,2026,1,monthly,4.3,$/bu,4.12,https://greenmatrix.digital/prices/co/corn/
 Colorado,CO,Corn,2026,2,monthly,4.23,$/bu,4.12,https://greenmatrix.digital/prices/co/corn/
 Colorado,CO,Corn,2026,3,monthly,4.43,$/bu,4.27,https://greenmatrix.digital/prices/co/corn/
 Colorado,CO,Corn,2026,4,monthly,4.33,$/bu,4.31,https://greenmatrix.digital/prices/co/corn/
@@ -268,6 +270,7 @@ Colorado,CO,Corn,2026,6,monthly,4.53,$/bu,4.28,https://greenmatrix.digital/price
 Colorado,CO,Corn,2026,7,monthly,4.76,$/bu,4.26,https://greenmatrix.digital/prices/co/corn/
 Colorado,CO,Corn,2026,8,monthly,5.16,$/bu,4.45,https://greenmatrix.digital/prices/co/corn/
 Colorado,CO,Corn,2026,9,monthly,5.39,$/bu,4.81,https://greenmatrix.digital/prices/co/corn/
+Colorado,CO,Corn,2026,10,monthly,4.87,$/bu,4.47,https://greenmatrix.digital/prices/co/corn/
 Colorado,CO,Wheat,2020,1,monthly,4.21,$/bu,4.88,https://greenmatrix.digital/prices/co/wheat/
 Colorado,CO,Wheat,2020,2,monthly,4.34,$/bu,4.88,https://greenmatrix.digital/prices/co/wheat/
 Colorado,CO,Wheat,2020,3,monthly,4.28,$/bu,4.86,https://greenmatrix.digital/prices/co/wheat/
@@ -355,6 +358,7 @@ Colorado,CO,Wheat,2026,6,monthly,5.55,$/bu,5.7,https://greenmatrix.digital/price
 Colorado,CO,Wheat,2026,7,monthly,6.41,$/bu,6.06,https://greenmatrix.digital/prices/co/wheat/
 Colorado,CO,Wheat,2026,8,monthly,6.88,$/bu,6.23,https://greenmatrix.digital/prices/co/wheat/
 Colorado,CO,Wheat,2026,9,monthly,7.31,$/bu,6.3,https://greenmatrix.digital/prices/co/wheat/
+Colorado,CO,Wheat,2026,10,monthly,6.7,$/bu,6.04,https://greenmatrix.digital/prices/co/wheat/
 Georgia,GA,Cotton,2020,1,monthly,0.629,$/lb,0.597,https://greenmatrix.digital/prices/ga/cotton/
 Georgia,GA,Cotton,2020,2,monthly,0.612,$/lb,0.606,https://greenmatrix.digital/prices/ga/cotton/
 Georgia,GA,Cotton,2020,3,monthly,0.558,$/lb,0.576,https://greenmatrix.digital/prices/ga/cotton/
@@ -415,6 +419,7 @@ Georgia,GA,Cotton,2026,2,monthly,0.652,$/lb,0.596,https://greenmatrix.digital/pr
 Georgia,GA,Cotton,2026,3,monthly,0.66,$/lb,0.62,https://greenmatrix.digital/prices/ga/cotton/
 Georgia,GA,Cotton,2026,4,monthly,0.688,$/lb,0.663,https://greenmatrix.digital/prices/ga/cotton/
 Georgia,GA,Cotton,2026,5,monthly,0.692,$/lb,0.713,https://greenmatrix.digital/prices/ga/cotton/
+Georgia,GA,Cotton,2026,10,monthly,0.828,$/lb,0.766,https://greenmatrix.digital/prices/ga/cotton/
 Iowa,IA,Corn,2020,1,monthly,3.78,$/bu,3.79,https://greenmatrix.digital/prices/ia/corn/
 Iowa,IA,Corn,2020,2,monthly,3.74,$/bu,3.78,https://greenmatrix.digital/prices/ia/corn/
 Iowa,IA,Corn,2020,3,monthly,3.64,$/bu,3.68,https://greenmatrix.digital/prices/ia/corn/
@@ -489,11 +494,11 @@ Iowa,IA,Corn,2025,6,monthly,4.46,$/bu,4.47,https://greenmatrix.digital/prices/ia
 Iowa,IA,Corn,2025,7,monthly,4.2,$/bu,4.29,https://greenmatrix.digital/prices/ia/corn/
 Iowa,IA,Corn,2025,8,monthly,3.89,$/bu,3.96,https://greenmatrix.digital/prices/ia/corn/
 Iowa,IA,Corn,2025,9,monthly,3.9,$/bu,4,https://greenmatrix.digital/prices/ia/corn/
-Iowa,IA,Corn,2025,10,monthly,3.9,$/bu,3.93,https://greenmatrix.digital/prices/ia/corn/
-Iowa,IA,Corn,2025,11,monthly,3.99,$/bu,3.98,https://greenmatrix.digital/prices/ia/corn/
+Iowa,IA,Corn,2025,10,monthly,3.91,$/bu,3.93,https://greenmatrix.digital/prices/ia/corn/
+Iowa,IA,Corn,2025,11,monthly,4,$/bu,3.98,https://greenmatrix.digital/prices/ia/corn/
 Iowa,IA,Corn,2025,12,monthly,4.21,$/bu,4.1,https://greenmatrix.digital/prices/ia/corn/
-Iowa,IA,Corn,2025,,marketing-year average,4.1,$/bu,,https://greenmatrix.digital/prices/ia/corn/
-Iowa,IA,Corn,2026,1,monthly,4.13,$/bu,4.12,https://greenmatrix.digital/prices/ia/corn/
+Iowa,IA,Corn,2025,,marketing-year average,4.17,$/bu,,https://greenmatrix.digital/prices/ia/corn/
+Iowa,IA,Corn,2026,1,monthly,4.19,$/bu,4.12,https://greenmatrix.digital/prices/ia/corn/
 Iowa,IA,Corn,2026,2,monthly,4.12,$/bu,4.12,https://greenmatrix.digital/prices/ia/corn/
 Iowa,IA,Corn,2026,3,monthly,4.28,$/bu,4.27,https://greenmatrix.digital/prices/ia/corn/
 Iowa,IA,Corn,2026,4,monthly,4.29,$/bu,4.31,https://greenmatrix.digital/prices/ia/corn/
@@ -502,6 +507,7 @@ Iowa,IA,Corn,2026,6,monthly,4.26,$/bu,4.28,https://greenmatrix.digital/prices/ia
 Iowa,IA,Corn,2026,7,monthly,4.26,$/bu,4.26,https://greenmatrix.digital/prices/ia/corn/
 Iowa,IA,Corn,2026,8,monthly,4.44,$/bu,4.45,https://greenmatrix.digital/prices/ia/corn/
 Iowa,IA,Corn,2026,9,monthly,4.72,$/bu,4.81,https://greenmatrix.digital/prices/ia/corn/
+Iowa,IA,Corn,2026,10,monthly,4.49,$/bu,4.47,https://greenmatrix.digital/prices/ia/corn/
 Iowa,IA,Soybeans,2020,1,monthly,8.73,$/bu,8.84,https://greenmatrix.digital/prices/ia/soybeans/
 Iowa,IA,Soybeans,2020,2,monthly,8.56,$/bu,8.6,https://greenmatrix.digital/prices/ia/soybeans/
 Iowa,IA,Soybeans,2020,3,monthly,8.43,$/bu,8.47,https://greenmatrix.digital/prices/ia/soybeans/
@@ -589,6 +595,7 @@ Iowa,IA,Soybeans,2026,6,monthly,11.2,$/bu,11.3,https://greenmatrix.digital/price
 Iowa,IA,Soybeans,2026,7,monthly,11.6,$/bu,11.6,https://greenmatrix.digital/prices/ia/soybeans/
 Iowa,IA,Soybeans,2026,8,monthly,12.1,$/bu,12.1,https://greenmatrix.digital/prices/ia/soybeans/
 Iowa,IA,Soybeans,2026,9,monthly,13,$/bu,12.2,https://greenmatrix.digital/prices/ia/soybeans/
+Iowa,IA,Soybeans,2026,10,monthly,11.6,$/bu,11.8,https://greenmatrix.digital/prices/ia/soybeans/
 Idaho,ID,Wheat,2020,1,monthly,5.16,$/bu,4.88,https://greenmatrix.digital/prices/id/wheat/
 Idaho,ID,Wheat,2020,2,monthly,5.28,$/bu,4.88,https://greenmatrix.digital/prices/id/wheat/
 Idaho,ID,Wheat,2020,3,monthly,5.01,$/bu,4.86,https://greenmatrix.digital/prices/id/wheat/
@@ -676,6 +683,7 @@ Idaho,ID,Wheat,2026,6,monthly,5.71,$/bu,5.7,https://greenmatrix.digital/prices/i
 Idaho,ID,Wheat,2026,7,monthly,6.06,$/bu,6.06,https://greenmatrix.digital/prices/id/wheat/
 Idaho,ID,Wheat,2026,8,monthly,6,$/bu,6.23,https://greenmatrix.digital/prices/id/wheat/
 Idaho,ID,Wheat,2026,9,monthly,6.24,$/bu,6.3,https://greenmatrix.digital/prices/id/wheat/
+Idaho,ID,Wheat,2026,10,monthly,6.11,$/bu,6.04,https://greenmatrix.digital/prices/id/wheat/
 Illinois,IL,Corn,2020,1,monthly,3.76,$/bu,3.79,https://greenmatrix.digital/prices/il/corn/
 Illinois,IL,Corn,2020,2,monthly,3.71,$/bu,3.78,https://greenmatrix.digital/prices/il/corn/
 Illinois,IL,Corn,2020,3,monthly,3.65,$/bu,3.68,https://greenmatrix.digital/prices/il/corn/
@@ -751,10 +759,10 @@ Illinois,IL,Corn,2025,7,monthly,4.28,$/bu,4.29,https://greenmatrix.digital/price
 Illinois,IL,Corn,2025,8,monthly,3.97,$/bu,3.96,https://greenmatrix.digital/prices/il/corn/
 Illinois,IL,Corn,2025,9,monthly,3.97,$/bu,4,https://greenmatrix.digital/prices/il/corn/
 Illinois,IL,Corn,2025,10,monthly,3.97,$/bu,3.93,https://greenmatrix.digital/prices/il/corn/
-Illinois,IL,Corn,2025,11,monthly,4.07,$/bu,3.98,https://greenmatrix.digital/prices/il/corn/
-Illinois,IL,Corn,2025,12,monthly,4.23,$/bu,4.1,https://greenmatrix.digital/prices/il/corn/
-Illinois,IL,Corn,2025,,marketing-year average,4.15,$/bu,,https://greenmatrix.digital/prices/il/corn/
-Illinois,IL,Corn,2026,1,monthly,4.1,$/bu,4.12,https://greenmatrix.digital/prices/il/corn/
+Illinois,IL,Corn,2025,11,monthly,4.08,$/bu,3.98,https://greenmatrix.digital/prices/il/corn/
+Illinois,IL,Corn,2025,12,monthly,4.24,$/bu,4.1,https://greenmatrix.digital/prices/il/corn/
+Illinois,IL,Corn,2025,,marketing-year average,4.22,$/bu,,https://greenmatrix.digital/prices/il/corn/
+Illinois,IL,Corn,2026,1,monthly,4.12,$/bu,4.12,https://greenmatrix.digital/prices/il/corn/
 Illinois,IL,Corn,2026,2,monthly,4.18,$/bu,4.12,https://greenmatrix.digital/prices/il/corn/
 Illinois,IL,Corn,2026,3,monthly,4.31,$/bu,4.27,https://greenmatrix.digital/prices/il/corn/
 Illinois,IL,Corn,2026,4,monthly,4.4,$/bu,4.31,https://greenmatrix.digital/prices/il/corn/
@@ -763,6 +771,7 @@ Illinois,IL,Corn,2026,6,monthly,4.42,$/bu,4.28,https://greenmatrix.digital/price
 Illinois,IL,Corn,2026,7,monthly,4.36,$/bu,4.26,https://greenmatrix.digital/prices/il/corn/
 Illinois,IL,Corn,2026,8,monthly,4.55,$/bu,4.45,https://greenmatrix.digital/prices/il/corn/
 Illinois,IL,Corn,2026,9,monthly,4.78,$/bu,4.81,https://greenmatrix.digital/prices/il/corn/
+Illinois,IL,Corn,2026,10,monthly,4.52,$/bu,4.47,https://greenmatrix.digital/prices/il/corn/
 Illinois,IL,Soybeans,2020,1,monthly,9,$/bu,8.84,https://greenmatrix.digital/prices/il/soybeans/
 Illinois,IL,Soybeans,2020,2,monthly,8.81,$/bu,8.6,https://greenmatrix.digital/prices/il/soybeans/
 Illinois,IL,Soybeans,2020,3,monthly,8.78,$/bu,8.47,https://greenmatrix.digital/prices/il/soybeans/
@@ -850,6 +859,7 @@ Illinois,IL,Soybeans,2026,6,monthly,11.6,$/bu,11.3,https://greenmatrix.digital/p
 Illinois,IL,Soybeans,2026,7,monthly,11.8,$/bu,11.6,https://greenmatrix.digital/prices/il/soybeans/
 Illinois,IL,Soybeans,2026,8,monthly,12.2,$/bu,12.1,https://greenmatrix.digital/prices/il/soybeans/
 Illinois,IL,Soybeans,2026,9,monthly,12.3,$/bu,12.2,https://greenmatrix.digital/prices/il/soybeans/
+Illinois,IL,Soybeans,2026,10,monthly,11.9,$/bu,11.8,https://greenmatrix.digital/prices/il/soybeans/
 Illinois,IL,Wheat,2020,1,monthly,5.69,$/bu,4.88,https://greenmatrix.digital/prices/il/wheat/
 Illinois,IL,Wheat,2020,3,monthly,6.19,$/bu,4.86,https://greenmatrix.digital/prices/il/wheat/
 Illinois,IL,Wheat,2020,4,monthly,5.85,$/bu,4.85,https://greenmatrix.digital/prices/il/wheat/
@@ -930,6 +940,7 @@ Illinois,IL,Wheat,2026,6,monthly,5.61,$/bu,5.7,https://greenmatrix.digital/price
 Illinois,IL,Wheat,2026,7,monthly,5.83,$/bu,6.06,https://greenmatrix.digital/prices/il/wheat/
 Illinois,IL,Wheat,2026,8,monthly,6.24,$/bu,6.23,https://greenmatrix.digital/prices/il/wheat/
 Illinois,IL,Wheat,2026,9,monthly,6.28,$/bu,6.3,https://greenmatrix.digital/prices/il/wheat/
+Illinois,IL,Wheat,2026,10,monthly,6.7,$/bu,6.04,https://greenmatrix.digital/prices/il/wheat/
 Indiana,IN,Corn,2020,1,monthly,4.1,$/bu,3.79,https://greenmatrix.digital/prices/in/corn/
 Indiana,IN,Corn,2020,2,monthly,4.04,$/bu,3.78,https://greenmatrix.digital/prices/in/corn/
 Indiana,IN,Corn,2020,3,monthly,4.03,$/bu,3.68,https://greenmatrix.digital/prices/in/corn/
@@ -1003,11 +1014,11 @@ Indiana,IN,Corn,2025,5,monthly,4.79,$/bu,4.64,https://greenmatrix.digital/prices
 Indiana,IN,Corn,2025,6,monthly,4.64,$/bu,4.47,https://greenmatrix.digital/prices/in/corn/
 Indiana,IN,Corn,2025,7,monthly,4.52,$/bu,4.29,https://greenmatrix.digital/prices/in/corn/
 Indiana,IN,Corn,2025,8,monthly,4.16,$/bu,3.96,https://greenmatrix.digital/prices/in/corn/
-Indiana,IN,Corn,2025,9,monthly,4.14,$/bu,4,https://greenmatrix.digital/prices/in/corn/
+Indiana,IN,Corn,2025,9,monthly,4.16,$/bu,4,https://greenmatrix.digital/prices/in/corn/
 Indiana,IN,Corn,2025,10,monthly,4.08,$/bu,3.93,https://greenmatrix.digital/prices/in/corn/
 Indiana,IN,Corn,2025,11,monthly,4.17,$/bu,3.98,https://greenmatrix.digital/prices/in/corn/
 Indiana,IN,Corn,2025,12,monthly,4.37,$/bu,4.1,https://greenmatrix.digital/prices/in/corn/
-Indiana,IN,Corn,2025,,marketing-year average,4.3,$/bu,,https://greenmatrix.digital/prices/in/corn/
+Indiana,IN,Corn,2025,,marketing-year average,4.43,$/bu,,https://greenmatrix.digital/prices/in/corn/
 Indiana,IN,Corn,2026,1,monthly,4.38,$/bu,4.12,https://greenmatrix.digital/prices/in/corn/
 Indiana,IN,Corn,2026,2,monthly,4.38,$/bu,4.12,https://greenmatrix.digital/prices/in/corn/
 Indiana,IN,Corn,2026,3,monthly,4.56,$/bu,4.27,https://greenmatrix.digital/prices/in/corn/
@@ -1017,6 +1028,7 @@ Indiana,IN,Corn,2026,6,monthly,4.66,$/bu,4.28,https://greenmatrix.digital/prices
 Indiana,IN,Corn,2026,7,monthly,4.68,$/bu,4.26,https://greenmatrix.digital/prices/in/corn/
 Indiana,IN,Corn,2026,8,monthly,4.86,$/bu,4.45,https://greenmatrix.digital/prices/in/corn/
 Indiana,IN,Corn,2026,9,monthly,5.05,$/bu,4.81,https://greenmatrix.digital/prices/in/corn/
+Indiana,IN,Corn,2026,10,monthly,4.59,$/bu,4.47,https://greenmatrix.digital/prices/in/corn/
 Indiana,IN,Soybeans,2020,1,monthly,9.22,$/bu,8.84,https://greenmatrix.digital/prices/in/soybeans/
 Indiana,IN,Soybeans,2020,2,monthly,9.04,$/bu,8.6,https://greenmatrix.digital/prices/in/soybeans/
 Indiana,IN,Soybeans,2020,3,monthly,9.01,$/bu,8.47,https://greenmatrix.digital/prices/in/soybeans/
@@ -1104,6 +1116,7 @@ Indiana,IN,Soybeans,2026,6,monthly,11.7,$/bu,11.3,https://greenmatrix.digital/pr
 Indiana,IN,Soybeans,2026,7,monthly,11.9,$/bu,11.6,https://greenmatrix.digital/prices/in/soybeans/
 Indiana,IN,Soybeans,2026,8,monthly,12.1,$/bu,12.1,https://greenmatrix.digital/prices/in/soybeans/
 Indiana,IN,Soybeans,2026,9,monthly,11.9,$/bu,12.2,https://greenmatrix.digital/prices/in/soybeans/
+Indiana,IN,Soybeans,2026,10,monthly,12,$/bu,11.8,https://greenmatrix.digital/prices/in/soybeans/
 Indiana,IN,Wheat,2020,1,monthly,5.48,$/bu,4.88,https://greenmatrix.digital/prices/in/wheat/
 Indiana,IN,Wheat,2020,2,monthly,5.32,$/bu,4.88,https://greenmatrix.digital/prices/in/wheat/
 Indiana,IN,Wheat,2020,3,monthly,5.43,$/bu,4.86,https://greenmatrix.digital/prices/in/wheat/
@@ -1185,6 +1198,7 @@ Indiana,IN,Wheat,2026,6,monthly,5.85,$/bu,5.7,https://greenmatrix.digital/prices
 Indiana,IN,Wheat,2026,7,monthly,5.9,$/bu,6.06,https://greenmatrix.digital/prices/in/wheat/
 Indiana,IN,Wheat,2026,8,monthly,6.31,$/bu,6.23,https://greenmatrix.digital/prices/in/wheat/
 Indiana,IN,Wheat,2026,9,monthly,6.46,$/bu,6.3,https://greenmatrix.digital/prices/in/wheat/
+Indiana,IN,Wheat,2026,10,monthly,5.92,$/bu,6.04,https://greenmatrix.digital/prices/in/wheat/
 Kansas,KS,Corn,2020,1,monthly,3.67,$/bu,3.79,https://greenmatrix.digital/prices/ks/corn/
 Kansas,KS,Corn,2020,2,monthly,3.66,$/bu,3.78,https://greenmatrix.digital/prices/ks/corn/
 Kansas,KS,Corn,2020,3,monthly,3.58,$/bu,3.68,https://greenmatrix.digital/prices/ks/corn/
@@ -1258,12 +1272,12 @@ Kansas,KS,Corn,2025,5,monthly,4.56,$/bu,4.64,https://greenmatrix.digital/prices/
 Kansas,KS,Corn,2025,6,monthly,4.39,$/bu,4.47,https://greenmatrix.digital/prices/ks/corn/
 Kansas,KS,Corn,2025,7,monthly,4.29,$/bu,4.29,https://greenmatrix.digital/prices/ks/corn/
 Kansas,KS,Corn,2025,8,monthly,4.11,$/bu,3.96,https://greenmatrix.digital/prices/ks/corn/
-Kansas,KS,Corn,2025,9,monthly,3.97,$/bu,4,https://greenmatrix.digital/prices/ks/corn/
+Kansas,KS,Corn,2025,9,monthly,3.96,$/bu,4,https://greenmatrix.digital/prices/ks/corn/
 Kansas,KS,Corn,2025,10,monthly,3.89,$/bu,3.93,https://greenmatrix.digital/prices/ks/corn/
-Kansas,KS,Corn,2025,11,monthly,3.89,$/bu,3.98,https://greenmatrix.digital/prices/ks/corn/
+Kansas,KS,Corn,2025,11,monthly,3.9,$/bu,3.98,https://greenmatrix.digital/prices/ks/corn/
 Kansas,KS,Corn,2025,12,monthly,3.97,$/bu,4.1,https://greenmatrix.digital/prices/ks/corn/
-Kansas,KS,Corn,2025,,marketing-year average,4,$/bu,,https://greenmatrix.digital/prices/ks/corn/
-Kansas,KS,Corn,2026,1,monthly,3.99,$/bu,4.12,https://greenmatrix.digital/prices/ks/corn/
+Kansas,KS,Corn,2025,,marketing-year average,4.02,$/bu,,https://greenmatrix.digital/prices/ks/corn/
+Kansas,KS,Corn,2026,1,monthly,4,$/bu,4.12,https://greenmatrix.digital/prices/ks/corn/
 Kansas,KS,Corn,2026,2,monthly,3.96,$/bu,4.12,https://greenmatrix.digital/prices/ks/corn/
 Kansas,KS,Corn,2026,3,monthly,4.13,$/bu,4.27,https://greenmatrix.digital/prices/ks/corn/
 Kansas,KS,Corn,2026,4,monthly,4.21,$/bu,4.31,https://greenmatrix.digital/prices/ks/corn/
@@ -1272,6 +1286,7 @@ Kansas,KS,Corn,2026,6,monthly,4.27,$/bu,4.28,https://greenmatrix.digital/prices/
 Kansas,KS,Corn,2026,7,monthly,4.27,$/bu,4.26,https://greenmatrix.digital/prices/ks/corn/
 Kansas,KS,Corn,2026,8,monthly,4.52,$/bu,4.45,https://greenmatrix.digital/prices/ks/corn/
 Kansas,KS,Corn,2026,9,monthly,4.8,$/bu,4.81,https://greenmatrix.digital/prices/ks/corn/
+Kansas,KS,Corn,2026,10,monthly,4.56,$/bu,4.47,https://greenmatrix.digital/prices/ks/corn/
 Kansas,KS,Soybeans,2020,1,monthly,8.55,$/bu,8.84,https://greenmatrix.digital/prices/ks/soybeans/
 Kansas,KS,Soybeans,2020,2,monthly,8.31,$/bu,8.6,https://greenmatrix.digital/prices/ks/soybeans/
 Kansas,KS,Soybeans,2020,3,monthly,8.19,$/bu,8.47,https://greenmatrix.digital/prices/ks/soybeans/
@@ -1359,6 +1374,7 @@ Kansas,KS,Soybeans,2026,6,monthly,11.2,$/bu,11.3,https://greenmatrix.digital/pri
 Kansas,KS,Soybeans,2026,7,monthly,11.7,$/bu,11.6,https://greenmatrix.digital/prices/ks/soybeans/
 Kansas,KS,Soybeans,2026,8,monthly,12.1,$/bu,12.1,https://greenmatrix.digital/prices/ks/soybeans/
 Kansas,KS,Soybeans,2026,9,monthly,12.3,$/bu,12.2,https://greenmatrix.digital/prices/ks/soybeans/
+Kansas,KS,Soybeans,2026,10,monthly,11.8,$/bu,11.8,https://greenmatrix.digital/prices/ks/soybeans/
 Kansas,KS,Wheat,2020,1,monthly,4.34,$/bu,4.88,https://greenmatrix.digital/prices/ks/wheat/
 Kansas,KS,Wheat,2020,2,monthly,4.42,$/bu,4.88,https://greenmatrix.digital/prices/ks/wheat/
 Kansas,KS,Wheat,2020,3,monthly,4.38,$/bu,4.86,https://greenmatrix.digital/prices/ks/wheat/
@@ -1446,6 +1462,7 @@ Kansas,KS,Wheat,2026,6,monthly,5.72,$/bu,5.7,https://greenmatrix.digital/prices/
 Kansas,KS,Wheat,2026,7,monthly,6.12,$/bu,6.06,https://greenmatrix.digital/prices/ks/wheat/
 Kansas,KS,Wheat,2026,8,monthly,6.84,$/bu,6.23,https://greenmatrix.digital/prices/ks/wheat/
 Kansas,KS,Wheat,2026,9,monthly,6.89,$/bu,6.3,https://greenmatrix.digital/prices/ks/wheat/
+Kansas,KS,Wheat,2026,10,monthly,6.44,$/bu,6.04,https://greenmatrix.digital/prices/ks/wheat/
 Kentucky,KY,Corn,2020,1,monthly,4.11,$/bu,3.79,https://greenmatrix.digital/prices/ky/corn/
 Kentucky,KY,Corn,2020,2,monthly,4.16,$/bu,3.78,https://greenmatrix.digital/prices/ky/corn/
 Kentucky,KY,Corn,2020,3,monthly,4.11,$/bu,3.68,https://greenmatrix.digital/prices/ky/corn/
@@ -1519,11 +1536,11 @@ Kentucky,KY,Corn,2025,5,monthly,4.9,$/bu,4.64,https://greenmatrix.digital/prices
 Kentucky,KY,Corn,2025,6,monthly,4.75,$/bu,4.47,https://greenmatrix.digital/prices/ky/corn/
 Kentucky,KY,Corn,2025,7,monthly,4.78,$/bu,4.29,https://greenmatrix.digital/prices/ky/corn/
 Kentucky,KY,Corn,2025,8,monthly,4.51,$/bu,3.96,https://greenmatrix.digital/prices/ky/corn/
-Kentucky,KY,Corn,2025,9,monthly,4.36,$/bu,4,https://greenmatrix.digital/prices/ky/corn/
-Kentucky,KY,Corn,2025,10,monthly,4.42,$/bu,3.93,https://greenmatrix.digital/prices/ky/corn/
+Kentucky,KY,Corn,2025,9,monthly,4.24,$/bu,4,https://greenmatrix.digital/prices/ky/corn/
+Kentucky,KY,Corn,2025,10,monthly,4.41,$/bu,3.93,https://greenmatrix.digital/prices/ky/corn/
 Kentucky,KY,Corn,2025,11,monthly,4.46,$/bu,3.98,https://greenmatrix.digital/prices/ky/corn/
 Kentucky,KY,Corn,2025,12,monthly,4.54,$/bu,4.1,https://greenmatrix.digital/prices/ky/corn/
-Kentucky,KY,Corn,2025,,marketing-year average,4.55,$/bu,,https://greenmatrix.digital/prices/ky/corn/
+Kentucky,KY,Corn,2025,,marketing-year average,4.6,$/bu,,https://greenmatrix.digital/prices/ky/corn/
 Kentucky,KY,Corn,2026,1,monthly,4.55,$/bu,4.12,https://greenmatrix.digital/prices/ky/corn/
 Kentucky,KY,Corn,2026,2,monthly,4.68,$/bu,4.12,https://greenmatrix.digital/prices/ky/corn/
 Kentucky,KY,Corn,2026,3,monthly,4.79,$/bu,4.27,https://greenmatrix.digital/prices/ky/corn/
@@ -1533,6 +1550,7 @@ Kentucky,KY,Corn,2026,6,monthly,4.88,$/bu,4.28,https://greenmatrix.digital/price
 Kentucky,KY,Corn,2026,7,monthly,4.8,$/bu,4.26,https://greenmatrix.digital/prices/ky/corn/
 Kentucky,KY,Corn,2026,8,monthly,4.81,$/bu,4.45,https://greenmatrix.digital/prices/ky/corn/
 Kentucky,KY,Corn,2026,9,monthly,4.84,$/bu,4.81,https://greenmatrix.digital/prices/ky/corn/
+Kentucky,KY,Corn,2026,10,monthly,4.85,$/bu,4.47,https://greenmatrix.digital/prices/ky/corn/
 Kentucky,KY,Soybeans,2020,1,monthly,9.22,$/bu,8.84,https://greenmatrix.digital/prices/ky/soybeans/
 Kentucky,KY,Soybeans,2020,2,monthly,9,$/bu,8.6,https://greenmatrix.digital/prices/ky/soybeans/
 Kentucky,KY,Soybeans,2020,3,monthly,8.99,$/bu,8.47,https://greenmatrix.digital/prices/ky/soybeans/
@@ -1617,6 +1635,7 @@ Kentucky,KY,Soybeans,2026,5,monthly,12.2,$/bu,11.6,https://greenmatrix.digital/p
 Kentucky,KY,Soybeans,2026,6,monthly,11.8,$/bu,11.3,https://greenmatrix.digital/prices/ky/soybeans/
 Kentucky,KY,Soybeans,2026,7,monthly,12.2,$/bu,11.6,https://greenmatrix.digital/prices/ky/soybeans/
 Kentucky,KY,Soybeans,2026,9,monthly,12.1,$/bu,12.2,https://greenmatrix.digital/prices/ky/soybeans/
+Kentucky,KY,Soybeans,2026,10,monthly,12.1,$/bu,11.8,https://greenmatrix.digital/prices/ky/soybeans/
 Louisiana,LA,Cotton,2020,1,monthly,0.634,$/lb,0.597,https://greenmatrix.digital/prices/la/cotton/
 Louisiana,LA,Cotton,2020,2,monthly,0.613,$/lb,0.606,https://greenmatrix.digital/prices/la/cotton/
 Louisiana,LA,Cotton,2020,10,monthly,0.639,$/lb,0.601,https://greenmatrix.digital/prices/la/cotton/
@@ -1649,6 +1668,7 @@ Louisiana,LA,Cotton,2025,,marketing-year average,0.673,$/lb,,https://greenmatrix
 Louisiana,LA,Cotton,2026,1,monthly,0.574,$/lb,0.606,https://greenmatrix.digital/prices/la/cotton/
 Louisiana,LA,Cotton,2026,2,monthly,0.625,$/lb,0.596,https://greenmatrix.digital/prices/la/cotton/
 Louisiana,LA,Cotton,2026,3,monthly,0.626,$/lb,0.62,https://greenmatrix.digital/prices/la/cotton/
+Louisiana,LA,Cotton,2026,10,monthly,0.775,$/lb,0.766,https://greenmatrix.digital/prices/la/cotton/
 Louisiana,LA,Soybeans,2020,1,monthly,9,$/bu,8.84,https://greenmatrix.digital/prices/la/soybeans/
 Louisiana,LA,Soybeans,2020,2,monthly,8.52,$/bu,8.6,https://greenmatrix.digital/prices/la/soybeans/
 Louisiana,LA,Soybeans,2020,5,monthly,8.65,$/bu,8.28,https://greenmatrix.digital/prices/la/soybeans/
@@ -1722,6 +1742,7 @@ Louisiana,LA,Soybeans,2026,6,monthly,11.4,$/bu,11.3,https://greenmatrix.digital/
 Louisiana,LA,Soybeans,2026,7,monthly,11.9,$/bu,11.6,https://greenmatrix.digital/prices/la/soybeans/
 Louisiana,LA,Soybeans,2026,8,monthly,12,$/bu,12.1,https://greenmatrix.digital/prices/la/soybeans/
 Louisiana,LA,Soybeans,2026,9,monthly,12.3,$/bu,12.2,https://greenmatrix.digital/prices/la/soybeans/
+Louisiana,LA,Soybeans,2026,10,monthly,12.3,$/bu,11.8,https://greenmatrix.digital/prices/la/soybeans/
 Michigan,MI,Corn,2020,1,monthly,3.92,$/bu,3.79,https://greenmatrix.digital/prices/mi/corn/
 Michigan,MI,Corn,2020,2,monthly,4.03,$/bu,3.78,https://greenmatrix.digital/prices/mi/corn/
 Michigan,MI,Corn,2020,3,monthly,3.73,$/bu,3.68,https://greenmatrix.digital/prices/mi/corn/
@@ -1799,9 +1820,9 @@ Michigan,MI,Corn,2025,9,monthly,4.1,$/bu,4,https://greenmatrix.digital/prices/mi
 Michigan,MI,Corn,2025,10,monthly,3.85,$/bu,3.93,https://greenmatrix.digital/prices/mi/corn/
 Michigan,MI,Corn,2025,11,monthly,3.76,$/bu,3.98,https://greenmatrix.digital/prices/mi/corn/
 Michigan,MI,Corn,2025,12,monthly,3.85,$/bu,4.1,https://greenmatrix.digital/prices/mi/corn/
-Michigan,MI,Corn,2025,,marketing-year average,3.9,$/bu,,https://greenmatrix.digital/prices/mi/corn/
+Michigan,MI,Corn,2025,,marketing-year average,4.19,$/bu,,https://greenmatrix.digital/prices/mi/corn/
 Michigan,MI,Corn,2026,1,monthly,4.09,$/bu,4.12,https://greenmatrix.digital/prices/mi/corn/
-Michigan,MI,Corn,2026,2,monthly,4.25,$/bu,4.12,https://greenmatrix.digital/prices/mi/corn/
+Michigan,MI,Corn,2026,2,monthly,4.58,$/bu,4.12,https://greenmatrix.digital/prices/mi/corn/
 Michigan,MI,Corn,2026,3,monthly,4.31,$/bu,4.27,https://greenmatrix.digital/prices/mi/corn/
 Michigan,MI,Corn,2026,4,monthly,4.41,$/bu,4.31,https://greenmatrix.digital/prices/mi/corn/
 Michigan,MI,Corn,2026,5,monthly,4.53,$/bu,4.48,https://greenmatrix.digital/prices/mi/corn/
@@ -1809,6 +1830,7 @@ Michigan,MI,Corn,2026,6,monthly,4.38,$/bu,4.28,https://greenmatrix.digital/price
 Michigan,MI,Corn,2026,7,monthly,4.43,$/bu,4.26,https://greenmatrix.digital/prices/mi/corn/
 Michigan,MI,Corn,2026,8,monthly,4.59,$/bu,4.45,https://greenmatrix.digital/prices/mi/corn/
 Michigan,MI,Corn,2026,9,monthly,4.88,$/bu,4.81,https://greenmatrix.digital/prices/mi/corn/
+Michigan,MI,Corn,2026,10,monthly,4.42,$/bu,4.47,https://greenmatrix.digital/prices/mi/corn/
 Michigan,MI,Soybeans,2020,1,monthly,9.03,$/bu,8.84,https://greenmatrix.digital/prices/mi/soybeans/
 Michigan,MI,Soybeans,2020,2,monthly,8.94,$/bu,8.6,https://greenmatrix.digital/prices/mi/soybeans/
 Michigan,MI,Soybeans,2020,3,monthly,8.9,$/bu,8.47,https://greenmatrix.digital/prices/mi/soybeans/
@@ -1892,6 +1914,7 @@ Michigan,MI,Soybeans,2026,3,monthly,11.6,$/bu,11.1,https://greenmatrix.digital/p
 Michigan,MI,Soybeans,2026,4,monthly,11.8,$/bu,11.2,https://greenmatrix.digital/prices/mi/soybeans/
 Michigan,MI,Soybeans,2026,7,monthly,12.3,$/bu,11.6,https://greenmatrix.digital/prices/mi/soybeans/
 Michigan,MI,Soybeans,2026,9,monthly,12.6,$/bu,12.2,https://greenmatrix.digital/prices/mi/soybeans/
+Michigan,MI,Soybeans,2026,10,monthly,12.2,$/bu,11.8,https://greenmatrix.digital/prices/mi/soybeans/
 Michigan,MI,Wheat,2020,1,monthly,5.58,$/bu,4.88,https://greenmatrix.digital/prices/mi/wheat/
 Michigan,MI,Wheat,2020,2,monthly,5.65,$/bu,4.88,https://greenmatrix.digital/prices/mi/wheat/
 Michigan,MI,Wheat,2020,3,monthly,5.66,$/bu,4.86,https://greenmatrix.digital/prices/mi/wheat/
@@ -1978,6 +2001,7 @@ Michigan,MI,Wheat,2026,6,monthly,5.94,$/bu,5.7,https://greenmatrix.digital/price
 Michigan,MI,Wheat,2026,7,monthly,6.04,$/bu,6.06,https://greenmatrix.digital/prices/mi/wheat/
 Michigan,MI,Wheat,2026,8,monthly,6.33,$/bu,6.23,https://greenmatrix.digital/prices/mi/wheat/
 Michigan,MI,Wheat,2026,9,monthly,6.57,$/bu,6.3,https://greenmatrix.digital/prices/mi/wheat/
+Michigan,MI,Wheat,2026,10,monthly,6.59,$/bu,6.04,https://greenmatrix.digital/prices/mi/wheat/
 Minnesota,MN,Corn,2020,1,monthly,3.59,$/bu,3.79,https://greenmatrix.digital/prices/mn/corn/
 Minnesota,MN,Corn,2020,2,monthly,3.58,$/bu,3.78,https://greenmatrix.digital/prices/mn/corn/
 Minnesota,MN,Corn,2020,3,monthly,3.49,$/bu,3.68,https://greenmatrix.digital/prices/mn/corn/
@@ -2053,18 +2077,19 @@ Minnesota,MN,Corn,2025,7,monthly,4.15,$/bu,4.29,https://greenmatrix.digital/pric
 Minnesota,MN,Corn,2025,8,monthly,3.76,$/bu,3.96,https://greenmatrix.digital/prices/mn/corn/
 Minnesota,MN,Corn,2025,9,monthly,3.82,$/bu,4,https://greenmatrix.digital/prices/mn/corn/
 Minnesota,MN,Corn,2025,10,monthly,3.79,$/bu,3.93,https://greenmatrix.digital/prices/mn/corn/
-Minnesota,MN,Corn,2025,11,monthly,3.83,$/bu,3.98,https://greenmatrix.digital/prices/mn/corn/
+Minnesota,MN,Corn,2025,11,monthly,3.82,$/bu,3.98,https://greenmatrix.digital/prices/mn/corn/
 Minnesota,MN,Corn,2025,12,monthly,3.9,$/bu,4.1,https://greenmatrix.digital/prices/mn/corn/
-Minnesota,MN,Corn,2025,,marketing-year average,3.95,$/bu,,https://greenmatrix.digital/prices/mn/corn/
+Minnesota,MN,Corn,2025,,marketing-year average,3.98,$/bu,,https://greenmatrix.digital/prices/mn/corn/
 Minnesota,MN,Corn,2026,1,monthly,3.87,$/bu,4.12,https://greenmatrix.digital/prices/mn/corn/
 Minnesota,MN,Corn,2026,2,monthly,3.89,$/bu,4.12,https://greenmatrix.digital/prices/mn/corn/
 Minnesota,MN,Corn,2026,3,monthly,3.99,$/bu,4.27,https://greenmatrix.digital/prices/mn/corn/
-Minnesota,MN,Corn,2026,4,monthly,3.94,$/bu,4.31,https://greenmatrix.digital/prices/mn/corn/
+Minnesota,MN,Corn,2026,4,monthly,3.95,$/bu,4.31,https://greenmatrix.digital/prices/mn/corn/
 Minnesota,MN,Corn,2026,5,monthly,4.17,$/bu,4.48,https://greenmatrix.digital/prices/mn/corn/
 Minnesota,MN,Corn,2026,6,monthly,4.05,$/bu,4.28,https://greenmatrix.digital/prices/mn/corn/
 Minnesota,MN,Corn,2026,7,monthly,3.99,$/bu,4.26,https://greenmatrix.digital/prices/mn/corn/
 Minnesota,MN,Corn,2026,8,monthly,4.12,$/bu,4.45,https://greenmatrix.digital/prices/mn/corn/
 Minnesota,MN,Corn,2026,9,monthly,4.51,$/bu,4.81,https://greenmatrix.digital/prices/mn/corn/
+Minnesota,MN,Corn,2026,10,monthly,4.21,$/bu,4.47,https://greenmatrix.digital/prices/mn/corn/
 Minnesota,MN,Soybeans,2020,1,monthly,8.44,$/bu,8.84,https://greenmatrix.digital/prices/mn/soybeans/
 Minnesota,MN,Soybeans,2020,2,monthly,7.84,$/bu,8.6,https://greenmatrix.digital/prices/mn/soybeans/
 Minnesota,MN,Soybeans,2020,3,monthly,7.46,$/bu,8.47,https://greenmatrix.digital/prices/mn/soybeans/
@@ -2152,6 +2177,7 @@ Minnesota,MN,Soybeans,2026,6,monthly,10.9,$/bu,11.3,https://greenmatrix.digital/
 Minnesota,MN,Soybeans,2026,7,monthly,11.3,$/bu,11.6,https://greenmatrix.digital/prices/mn/soybeans/
 Minnesota,MN,Soybeans,2026,8,monthly,11.7,$/bu,12.1,https://greenmatrix.digital/prices/mn/soybeans/
 Minnesota,MN,Soybeans,2026,9,monthly,11.8,$/bu,12.2,https://greenmatrix.digital/prices/mn/soybeans/
+Minnesota,MN,Soybeans,2026,10,monthly,11.6,$/bu,11.8,https://greenmatrix.digital/prices/mn/soybeans/
 Minnesota,MN,Wheat,2020,1,monthly,4.89,$/bu,4.88,https://greenmatrix.digital/prices/mn/wheat/
 Minnesota,MN,Wheat,2020,2,monthly,4.4,$/bu,4.88,https://greenmatrix.digital/prices/mn/wheat/
 Minnesota,MN,Wheat,2020,3,monthly,4.76,$/bu,4.86,https://greenmatrix.digital/prices/mn/wheat/
@@ -2239,6 +2265,7 @@ Minnesota,MN,Wheat,2026,6,monthly,5.72,$/bu,5.7,https://greenmatrix.digital/pric
 Minnesota,MN,Wheat,2026,7,monthly,6.08,$/bu,6.06,https://greenmatrix.digital/prices/mn/wheat/
 Minnesota,MN,Wheat,2026,8,monthly,6.21,$/bu,6.23,https://greenmatrix.digital/prices/mn/wheat/
 Minnesota,MN,Wheat,2026,9,monthly,6.53,$/bu,6.3,https://greenmatrix.digital/prices/mn/wheat/
+Minnesota,MN,Wheat,2026,10,monthly,6.4,$/bu,6.04,https://greenmatrix.digital/prices/mn/wheat/
 Missouri,MO,Corn,2020,1,monthly,3.9,$/bu,3.79,https://greenmatrix.digital/prices/mo/corn/
 Missouri,MO,Corn,2020,2,monthly,3.93,$/bu,3.78,https://greenmatrix.digital/prices/mo/corn/
 Missouri,MO,Corn,2020,3,monthly,3.85,$/bu,3.68,https://greenmatrix.digital/prices/mo/corn/
@@ -2312,12 +2339,12 @@ Missouri,MO,Corn,2025,5,monthly,4.67,$/bu,4.64,https://greenmatrix.digital/price
 Missouri,MO,Corn,2025,6,monthly,4.47,$/bu,4.47,https://greenmatrix.digital/prices/mo/corn/
 Missouri,MO,Corn,2025,7,monthly,4.26,$/bu,4.29,https://greenmatrix.digital/prices/mo/corn/
 Missouri,MO,Corn,2025,8,monthly,3.94,$/bu,3.96,https://greenmatrix.digital/prices/mo/corn/
-Missouri,MO,Corn,2025,9,monthly,3.96,$/bu,4,https://greenmatrix.digital/prices/mo/corn/
+Missouri,MO,Corn,2025,9,monthly,3.98,$/bu,4,https://greenmatrix.digital/prices/mo/corn/
 Missouri,MO,Corn,2025,10,monthly,3.88,$/bu,3.93,https://greenmatrix.digital/prices/mo/corn/
 Missouri,MO,Corn,2025,11,monthly,4.11,$/bu,3.98,https://greenmatrix.digital/prices/mo/corn/
 Missouri,MO,Corn,2025,12,monthly,4.27,$/bu,4.1,https://greenmatrix.digital/prices/mo/corn/
-Missouri,MO,Corn,2025,,marketing-year average,4.15,$/bu,,https://greenmatrix.digital/prices/mo/corn/
-Missouri,MO,Corn,2026,1,monthly,4.23,$/bu,4.12,https://greenmatrix.digital/prices/mo/corn/
+Missouri,MO,Corn,2025,,marketing-year average,4.26,$/bu,,https://greenmatrix.digital/prices/mo/corn/
+Missouri,MO,Corn,2026,1,monthly,4.24,$/bu,4.12,https://greenmatrix.digital/prices/mo/corn/
 Missouri,MO,Corn,2026,2,monthly,4.29,$/bu,4.12,https://greenmatrix.digital/prices/mo/corn/
 Missouri,MO,Corn,2026,3,monthly,4.4,$/bu,4.27,https://greenmatrix.digital/prices/mo/corn/
 Missouri,MO,Corn,2026,4,monthly,4.49,$/bu,4.31,https://greenmatrix.digital/prices/mo/corn/
@@ -2326,6 +2353,7 @@ Missouri,MO,Corn,2026,6,monthly,4.39,$/bu,4.28,https://greenmatrix.digital/price
 Missouri,MO,Corn,2026,7,monthly,4.42,$/bu,4.26,https://greenmatrix.digital/prices/mo/corn/
 Missouri,MO,Corn,2026,8,monthly,4.46,$/bu,4.45,https://greenmatrix.digital/prices/mo/corn/
 Missouri,MO,Corn,2026,9,monthly,4.85,$/bu,4.81,https://greenmatrix.digital/prices/mo/corn/
+Missouri,MO,Corn,2026,10,monthly,4.57,$/bu,4.47,https://greenmatrix.digital/prices/mo/corn/
 Missouri,MO,Soybeans,2020,1,monthly,8.93,$/bu,8.84,https://greenmatrix.digital/prices/mo/soybeans/
 Missouri,MO,Soybeans,2020,2,monthly,8.87,$/bu,8.6,https://greenmatrix.digital/prices/mo/soybeans/
 Missouri,MO,Soybeans,2020,3,monthly,8.78,$/bu,8.47,https://greenmatrix.digital/prices/mo/soybeans/
@@ -2413,6 +2441,7 @@ Missouri,MO,Soybeans,2026,6,monthly,11.6,$/bu,11.3,https://greenmatrix.digital/p
 Missouri,MO,Soybeans,2026,7,monthly,11.8,$/bu,11.6,https://greenmatrix.digital/prices/mo/soybeans/
 Missouri,MO,Soybeans,2026,8,monthly,12.2,$/bu,12.1,https://greenmatrix.digital/prices/mo/soybeans/
 Missouri,MO,Soybeans,2026,9,monthly,12.3,$/bu,12.2,https://greenmatrix.digital/prices/mo/soybeans/
+Missouri,MO,Soybeans,2026,10,monthly,12,$/bu,11.8,https://greenmatrix.digital/prices/mo/soybeans/
 Missouri,MO,Wheat,2020,1,monthly,5.39,$/bu,4.88,https://greenmatrix.digital/prices/mo/wheat/
 Missouri,MO,Wheat,2020,2,monthly,5.82,$/bu,4.88,https://greenmatrix.digital/prices/mo/wheat/
 Missouri,MO,Wheat,2020,3,monthly,5.66,$/bu,4.86,https://greenmatrix.digital/prices/mo/wheat/
@@ -2500,6 +2529,7 @@ Missouri,MO,Wheat,2026,6,monthly,5.78,$/bu,5.7,https://greenmatrix.digital/price
 Missouri,MO,Wheat,2026,7,monthly,5.86,$/bu,6.06,https://greenmatrix.digital/prices/mo/wheat/
 Missouri,MO,Wheat,2026,8,monthly,6.4,$/bu,6.23,https://greenmatrix.digital/prices/mo/wheat/
 Missouri,MO,Wheat,2026,9,monthly,6.24,$/bu,6.3,https://greenmatrix.digital/prices/mo/wheat/
+Missouri,MO,Wheat,2026,10,monthly,6.67,$/bu,6.04,https://greenmatrix.digital/prices/mo/wheat/
 Mississippi,MS,Cotton,2020,1,monthly,0.596,$/lb,0.597,https://greenmatrix.digital/prices/ms/cotton/
 Mississippi,MS,Cotton,2020,2,monthly,0.625,$/lb,0.606,https://greenmatrix.digital/prices/ms/cotton/
 Mississippi,MS,Cotton,2020,11,monthly,0.624,$/lb,0.634,https://greenmatrix.digital/prices/ms/cotton/
@@ -2598,6 +2628,7 @@ Mississippi,MS,Soybeans,2026,4,monthly,11.3,$/bu,11.2,https://greenmatrix.digita
 Mississippi,MS,Soybeans,2026,7,monthly,11.1,$/bu,11.6,https://greenmatrix.digital/prices/ms/soybeans/
 Mississippi,MS,Soybeans,2026,8,monthly,11.8,$/bu,12.1,https://greenmatrix.digital/prices/ms/soybeans/
 Mississippi,MS,Soybeans,2026,9,monthly,12.2,$/bu,12.2,https://greenmatrix.digital/prices/ms/soybeans/
+Mississippi,MS,Soybeans,2026,10,monthly,12,$/bu,11.8,https://greenmatrix.digital/prices/ms/soybeans/
 Montana,MT,Wheat,2020,1,monthly,4.9,$/bu,4.88,https://greenmatrix.digital/prices/mt/wheat/
 Montana,MT,Wheat,2020,2,monthly,4.8,$/bu,4.88,https://greenmatrix.digital/prices/mt/wheat/
 Montana,MT,Wheat,2020,3,monthly,5.01,$/bu,4.86,https://greenmatrix.digital/prices/mt/wheat/
@@ -2684,6 +2715,7 @@ Montana,MT,Wheat,2026,6,monthly,5.52,$/bu,5.7,https://greenmatrix.digital/prices
 Montana,MT,Wheat,2026,7,monthly,5.86,$/bu,6.06,https://greenmatrix.digital/prices/mt/wheat/
 Montana,MT,Wheat,2026,8,monthly,6.09,$/bu,6.23,https://greenmatrix.digital/prices/mt/wheat/
 Montana,MT,Wheat,2026,9,monthly,6.26,$/bu,6.3,https://greenmatrix.digital/prices/mt/wheat/
+Montana,MT,Wheat,2026,10,monthly,6.34,$/bu,6.04,https://greenmatrix.digital/prices/mt/wheat/
 North Carolina,NC,Corn,2020,1,monthly,4.73,$/bu,3.79,https://greenmatrix.digital/prices/nc/corn/
 North Carolina,NC,Corn,2020,2,monthly,4.63,$/bu,3.78,https://greenmatrix.digital/prices/nc/corn/
 North Carolina,NC,Corn,2020,3,monthly,4.58,$/bu,3.68,https://greenmatrix.digital/prices/nc/corn/
@@ -2758,10 +2790,10 @@ North Carolina,NC,Corn,2025,6,monthly,5.73,$/bu,4.47,https://greenmatrix.digital
 North Carolina,NC,Corn,2025,7,monthly,5.36,$/bu,4.29,https://greenmatrix.digital/prices/nc/corn/
 North Carolina,NC,Corn,2025,8,monthly,4.68,$/bu,3.96,https://greenmatrix.digital/prices/nc/corn/
 North Carolina,NC,Corn,2025,9,monthly,4.52,$/bu,4,https://greenmatrix.digital/prices/nc/corn/
-North Carolina,NC,Corn,2025,10,monthly,4.98,$/bu,3.93,https://greenmatrix.digital/prices/nc/corn/
+North Carolina,NC,Corn,2025,10,monthly,5.01,$/bu,3.93,https://greenmatrix.digital/prices/nc/corn/
 North Carolina,NC,Corn,2025,11,monthly,5.04,$/bu,3.98,https://greenmatrix.digital/prices/nc/corn/
 North Carolina,NC,Corn,2025,12,monthly,5.02,$/bu,4.1,https://greenmatrix.digital/prices/nc/corn/
-North Carolina,NC,Corn,2025,,marketing-year average,4.75,$/bu,,https://greenmatrix.digital/prices/nc/corn/
+North Carolina,NC,Corn,2025,,marketing-year average,4.86,$/bu,,https://greenmatrix.digital/prices/nc/corn/
 North Carolina,NC,Corn,2026,1,monthly,5.05,$/bu,4.12,https://greenmatrix.digital/prices/nc/corn/
 North Carolina,NC,Corn,2026,2,monthly,5.05,$/bu,4.12,https://greenmatrix.digital/prices/nc/corn/
 North Carolina,NC,Corn,2026,3,monthly,5.23,$/bu,4.27,https://greenmatrix.digital/prices/nc/corn/
@@ -2771,6 +2803,7 @@ North Carolina,NC,Corn,2026,6,monthly,5.36,$/bu,4.28,https://greenmatrix.digital
 North Carolina,NC,Corn,2026,7,monthly,5.46,$/bu,4.26,https://greenmatrix.digital/prices/nc/corn/
 North Carolina,NC,Corn,2026,8,monthly,5.53,$/bu,4.45,https://greenmatrix.digital/prices/nc/corn/
 North Carolina,NC,Corn,2026,9,monthly,5.66,$/bu,4.81,https://greenmatrix.digital/prices/nc/corn/
+North Carolina,NC,Corn,2026,10,monthly,5.49,$/bu,4.47,https://greenmatrix.digital/prices/nc/corn/
 North Carolina,NC,Cotton,2020,1,monthly,0.639,$/lb,0.597,https://greenmatrix.digital/prices/nc/cotton/
 North Carolina,NC,Cotton,2020,2,monthly,0.64,$/lb,0.606,https://greenmatrix.digital/prices/nc/cotton/
 North Carolina,NC,Cotton,2020,3,monthly,0.583,$/lb,0.576,https://greenmatrix.digital/prices/nc/cotton/
@@ -2902,6 +2935,7 @@ North Carolina,NC,Soybeans,2026,6,monthly,11.6,$/bu,11.3,https://greenmatrix.dig
 North Carolina,NC,Soybeans,2026,7,monthly,12.2,$/bu,11.6,https://greenmatrix.digital/prices/nc/soybeans/
 North Carolina,NC,Soybeans,2026,8,monthly,12.4,$/bu,12.1,https://greenmatrix.digital/prices/nc/soybeans/
 North Carolina,NC,Soybeans,2026,9,monthly,12.2,$/bu,12.2,https://greenmatrix.digital/prices/nc/soybeans/
+North Carolina,NC,Soybeans,2026,10,monthly,11.9,$/bu,11.8,https://greenmatrix.digital/prices/nc/soybeans/
 North Carolina,NC,Wheat,2020,1,monthly,5.94,$/bu,4.88,https://greenmatrix.digital/prices/nc/wheat/
 North Carolina,NC,Wheat,2020,2,monthly,5.51,$/bu,4.88,https://greenmatrix.digital/prices/nc/wheat/
 North Carolina,NC,Wheat,2020,3,monthly,6.37,$/bu,4.86,https://greenmatrix.digital/prices/nc/wheat/
@@ -2985,6 +3019,7 @@ North Carolina,NC,Wheat,2026,6,monthly,5.2,$/bu,5.7,https://greenmatrix.digital/
 North Carolina,NC,Wheat,2026,7,monthly,6,$/bu,6.06,https://greenmatrix.digital/prices/nc/wheat/
 North Carolina,NC,Wheat,2026,8,monthly,6.86,$/bu,6.23,https://greenmatrix.digital/prices/nc/wheat/
 North Carolina,NC,Wheat,2026,9,monthly,6.09,$/bu,6.3,https://greenmatrix.digital/prices/nc/wheat/
+North Carolina,NC,Wheat,2026,10,monthly,5.31,$/bu,6.04,https://greenmatrix.digital/prices/nc/wheat/
 North Dakota,ND,Corn,2020,1,monthly,3.22,$/bu,3.79,https://greenmatrix.digital/prices/nd/corn/
 North Dakota,ND,Corn,2020,2,monthly,3.17,$/bu,3.78,https://greenmatrix.digital/prices/nd/corn/
 North Dakota,ND,Corn,2020,3,monthly,3.16,$/bu,3.68,https://greenmatrix.digital/prices/nd/corn/
@@ -3059,11 +3094,11 @@ North Dakota,ND,Corn,2025,6,monthly,4.09,$/bu,4.47,https://greenmatrix.digital/p
 North Dakota,ND,Corn,2025,7,monthly,4.03,$/bu,4.29,https://greenmatrix.digital/prices/nd/corn/
 North Dakota,ND,Corn,2025,8,monthly,3.63,$/bu,3.96,https://greenmatrix.digital/prices/nd/corn/
 North Dakota,ND,Corn,2025,9,monthly,3.79,$/bu,4,https://greenmatrix.digital/prices/nd/corn/
-North Dakota,ND,Corn,2025,10,monthly,3.71,$/bu,3.93,https://greenmatrix.digital/prices/nd/corn/
-North Dakota,ND,Corn,2025,11,monthly,3.71,$/bu,3.98,https://greenmatrix.digital/prices/nd/corn/
-North Dakota,ND,Corn,2025,12,monthly,3.67,$/bu,4.1,https://greenmatrix.digital/prices/nd/corn/
-North Dakota,ND,Corn,2025,,marketing-year average,3.8,$/bu,,https://greenmatrix.digital/prices/nd/corn/
-North Dakota,ND,Corn,2026,1,monthly,3.76,$/bu,4.12,https://greenmatrix.digital/prices/nd/corn/
+North Dakota,ND,Corn,2025,10,monthly,3.59,$/bu,3.93,https://greenmatrix.digital/prices/nd/corn/
+North Dakota,ND,Corn,2025,11,monthly,3.69,$/bu,3.98,https://greenmatrix.digital/prices/nd/corn/
+North Dakota,ND,Corn,2025,12,monthly,3.68,$/bu,4.1,https://greenmatrix.digital/prices/nd/corn/
+North Dakota,ND,Corn,2025,,marketing-year average,3.81,$/bu,,https://greenmatrix.digital/prices/nd/corn/
+North Dakota,ND,Corn,2026,1,monthly,3.75,$/bu,4.12,https://greenmatrix.digital/prices/nd/corn/
 North Dakota,ND,Corn,2026,2,monthly,3.66,$/bu,4.12,https://greenmatrix.digital/prices/nd/corn/
 North Dakota,ND,Corn,2026,3,monthly,3.82,$/bu,4.27,https://greenmatrix.digital/prices/nd/corn/
 North Dakota,ND,Corn,2026,4,monthly,3.96,$/bu,4.31,https://greenmatrix.digital/prices/nd/corn/
@@ -3072,6 +3107,7 @@ North Dakota,ND,Corn,2026,6,monthly,3.95,$/bu,4.28,https://greenmatrix.digital/p
 North Dakota,ND,Corn,2026,7,monthly,3.89,$/bu,4.26,https://greenmatrix.digital/prices/nd/corn/
 North Dakota,ND,Corn,2026,8,monthly,4.07,$/bu,4.45,https://greenmatrix.digital/prices/nd/corn/
 North Dakota,ND,Corn,2026,9,monthly,4.24,$/bu,4.81,https://greenmatrix.digital/prices/nd/corn/
+North Dakota,ND,Corn,2026,10,monthly,3.91,$/bu,4.47,https://greenmatrix.digital/prices/nd/corn/
 North Dakota,ND,Soybeans,2020,1,monthly,8.06,$/bu,8.84,https://greenmatrix.digital/prices/nd/soybeans/
 North Dakota,ND,Soybeans,2020,2,monthly,7.83,$/bu,8.6,https://greenmatrix.digital/prices/nd/soybeans/
 North Dakota,ND,Soybeans,2020,3,monthly,7.67,$/bu,8.47,https://greenmatrix.digital/prices/nd/soybeans/
@@ -3159,6 +3195,7 @@ North Dakota,ND,Soybeans,2026,6,monthly,10.7,$/bu,11.3,https://greenmatrix.digit
 North Dakota,ND,Soybeans,2026,7,monthly,11,$/bu,11.6,https://greenmatrix.digital/prices/nd/soybeans/
 North Dakota,ND,Soybeans,2026,8,monthly,11.4,$/bu,12.1,https://greenmatrix.digital/prices/nd/soybeans/
 North Dakota,ND,Soybeans,2026,9,monthly,11.5,$/bu,12.2,https://greenmatrix.digital/prices/nd/soybeans/
+North Dakota,ND,Soybeans,2026,10,monthly,11.6,$/bu,11.8,https://greenmatrix.digital/prices/nd/soybeans/
 North Dakota,ND,Wheat,2020,1,monthly,4.71,$/bu,4.88,https://greenmatrix.digital/prices/nd/wheat/
 North Dakota,ND,Wheat,2020,2,monthly,4.72,$/bu,4.88,https://greenmatrix.digital/prices/nd/wheat/
 North Dakota,ND,Wheat,2020,3,monthly,4.75,$/bu,4.86,https://greenmatrix.digital/prices/nd/wheat/
@@ -3246,6 +3283,7 @@ North Dakota,ND,Wheat,2026,6,monthly,5.76,$/bu,5.7,https://greenmatrix.digital/p
 North Dakota,ND,Wheat,2026,7,monthly,5.92,$/bu,6.06,https://greenmatrix.digital/prices/nd/wheat/
 North Dakota,ND,Wheat,2026,8,monthly,6.19,$/bu,6.23,https://greenmatrix.digital/prices/nd/wheat/
 North Dakota,ND,Wheat,2026,9,monthly,6.33,$/bu,6.3,https://greenmatrix.digital/prices/nd/wheat/
+North Dakota,ND,Wheat,2026,10,monthly,5.9,$/bu,6.04,https://greenmatrix.digital/prices/nd/wheat/
 Nebraska,NE,Corn,2020,1,monthly,3.7,$/bu,3.79,https://greenmatrix.digital/prices/ne/corn/
 Nebraska,NE,Corn,2020,2,monthly,3.71,$/bu,3.78,https://greenmatrix.digital/prices/ne/corn/
 Nebraska,NE,Corn,2020,3,monthly,3.63,$/bu,3.68,https://greenmatrix.digital/prices/ne/corn/
@@ -3323,7 +3361,7 @@ Nebraska,NE,Corn,2025,9,monthly,4.02,$/bu,4,https://greenmatrix.digital/prices/n
 Nebraska,NE,Corn,2025,10,monthly,3.96,$/bu,3.93,https://greenmatrix.digital/prices/ne/corn/
 Nebraska,NE,Corn,2025,11,monthly,4.01,$/bu,3.98,https://greenmatrix.digital/prices/ne/corn/
 Nebraska,NE,Corn,2025,12,monthly,4.06,$/bu,4.1,https://greenmatrix.digital/prices/ne/corn/
-Nebraska,NE,Corn,2025,,marketing-year average,4.1,$/bu,,https://greenmatrix.digital/prices/ne/corn/
+Nebraska,NE,Corn,2025,,marketing-year average,4.13,$/bu,,https://greenmatrix.digital/prices/ne/corn/
 Nebraska,NE,Corn,2026,1,monthly,4.08,$/bu,4.12,https://greenmatrix.digital/prices/ne/corn/
 Nebraska,NE,Corn,2026,2,monthly,4.01,$/bu,4.12,https://greenmatrix.digital/prices/ne/corn/
 Nebraska,NE,Corn,2026,3,monthly,4.16,$/bu,4.27,https://greenmatrix.digital/prices/ne/corn/
@@ -3333,6 +3371,7 @@ Nebraska,NE,Corn,2026,6,monthly,4.25,$/bu,4.28,https://greenmatrix.digital/price
 Nebraska,NE,Corn,2026,7,monthly,4.25,$/bu,4.26,https://greenmatrix.digital/prices/ne/corn/
 Nebraska,NE,Corn,2026,8,monthly,4.43,$/bu,4.45,https://greenmatrix.digital/prices/ne/corn/
 Nebraska,NE,Corn,2026,9,monthly,4.79,$/bu,4.81,https://greenmatrix.digital/prices/ne/corn/
+Nebraska,NE,Corn,2026,10,monthly,4.67,$/bu,4.47,https://greenmatrix.digital/prices/ne/corn/
 Nebraska,NE,Soybeans,2020,1,monthly,8.53,$/bu,8.84,https://greenmatrix.digital/prices/ne/soybeans/
 Nebraska,NE,Soybeans,2020,2,monthly,8.33,$/bu,8.6,https://greenmatrix.digital/prices/ne/soybeans/
 Nebraska,NE,Soybeans,2020,3,monthly,8.23,$/bu,8.47,https://greenmatrix.digital/prices/ne/soybeans/
@@ -3420,6 +3459,7 @@ Nebraska,NE,Soybeans,2026,6,monthly,11.1,$/bu,11.3,https://greenmatrix.digital/p
 Nebraska,NE,Soybeans,2026,7,monthly,11.6,$/bu,11.6,https://greenmatrix.digital/prices/ne/soybeans/
 Nebraska,NE,Soybeans,2026,8,monthly,12.1,$/bu,12.1,https://greenmatrix.digital/prices/ne/soybeans/
 Nebraska,NE,Soybeans,2026,9,monthly,12.4,$/bu,12.2,https://greenmatrix.digital/prices/ne/soybeans/
+Nebraska,NE,Soybeans,2026,10,monthly,11.7,$/bu,11.8,https://greenmatrix.digital/prices/ne/soybeans/
 Nebraska,NE,Wheat,2020,1,monthly,4.13,$/bu,4.88,https://greenmatrix.digital/prices/ne/wheat/
 Nebraska,NE,Wheat,2020,2,monthly,4.4,$/bu,4.88,https://greenmatrix.digital/prices/ne/wheat/
 Nebraska,NE,Wheat,2020,3,monthly,4.3,$/bu,4.86,https://greenmatrix.digital/prices/ne/wheat/
@@ -3507,6 +3547,7 @@ Nebraska,NE,Wheat,2026,6,monthly,5.28,$/bu,5.7,https://greenmatrix.digital/price
 Nebraska,NE,Wheat,2026,7,monthly,6.15,$/bu,6.06,https://greenmatrix.digital/prices/ne/wheat/
 Nebraska,NE,Wheat,2026,8,monthly,6.67,$/bu,6.23,https://greenmatrix.digital/prices/ne/wheat/
 Nebraska,NE,Wheat,2026,9,monthly,7.09,$/bu,6.3,https://greenmatrix.digital/prices/ne/wheat/
+Nebraska,NE,Wheat,2026,10,monthly,6.15,$/bu,6.04,https://greenmatrix.digital/prices/ne/wheat/
 Ohio,OH,Corn,2020,1,monthly,4.15,$/bu,3.79,https://greenmatrix.digital/prices/oh/corn/
 Ohio,OH,Corn,2020,2,monthly,4.14,$/bu,3.78,https://greenmatrix.digital/prices/oh/corn/
 Ohio,OH,Corn,2020,3,monthly,3.99,$/bu,3.68,https://greenmatrix.digital/prices/oh/corn/
@@ -3580,11 +3621,11 @@ Ohio,OH,Corn,2025,5,monthly,4.87,$/bu,4.64,https://greenmatrix.digital/prices/oh
 Ohio,OH,Corn,2025,6,monthly,4.7,$/bu,4.47,https://greenmatrix.digital/prices/oh/corn/
 Ohio,OH,Corn,2025,7,monthly,4.57,$/bu,4.29,https://greenmatrix.digital/prices/oh/corn/
 Ohio,OH,Corn,2025,8,monthly,4.16,$/bu,3.96,https://greenmatrix.digital/prices/oh/corn/
-Ohio,OH,Corn,2025,9,monthly,3.97,$/bu,4,https://greenmatrix.digital/prices/oh/corn/
+Ohio,OH,Corn,2025,9,monthly,4.02,$/bu,4,https://greenmatrix.digital/prices/oh/corn/
 Ohio,OH,Corn,2025,10,monthly,3.98,$/bu,3.93,https://greenmatrix.digital/prices/oh/corn/
 Ohio,OH,Corn,2025,11,monthly,4.15,$/bu,3.98,https://greenmatrix.digital/prices/oh/corn/
 Ohio,OH,Corn,2025,12,monthly,4.36,$/bu,4.1,https://greenmatrix.digital/prices/oh/corn/
-Ohio,OH,Corn,2025,,marketing-year average,4.25,$/bu,,https://greenmatrix.digital/prices/oh/corn/
+Ohio,OH,Corn,2025,,marketing-year average,4.39,$/bu,,https://greenmatrix.digital/prices/oh/corn/
 Ohio,OH,Corn,2026,1,monthly,4.19,$/bu,4.12,https://greenmatrix.digital/prices/oh/corn/
 Ohio,OH,Corn,2026,2,monthly,4.41,$/bu,4.12,https://greenmatrix.digital/prices/oh/corn/
 Ohio,OH,Corn,2026,3,monthly,4.59,$/bu,4.27,https://greenmatrix.digital/prices/oh/corn/
@@ -3594,6 +3635,7 @@ Ohio,OH,Corn,2026,6,monthly,4.59,$/bu,4.28,https://greenmatrix.digital/prices/oh
 Ohio,OH,Corn,2026,7,monthly,4.68,$/bu,4.26,https://greenmatrix.digital/prices/oh/corn/
 Ohio,OH,Corn,2026,8,monthly,4.82,$/bu,4.45,https://greenmatrix.digital/prices/oh/corn/
 Ohio,OH,Corn,2026,9,monthly,5.18,$/bu,4.81,https://greenmatrix.digital/prices/oh/corn/
+Ohio,OH,Corn,2026,10,monthly,4.54,$/bu,4.47,https://greenmatrix.digital/prices/oh/corn/
 Ohio,OH,Soybeans,2020,1,monthly,9.39,$/bu,8.84,https://greenmatrix.digital/prices/oh/soybeans/
 Ohio,OH,Soybeans,2020,2,monthly,9.3,$/bu,8.6,https://greenmatrix.digital/prices/oh/soybeans/
 Ohio,OH,Soybeans,2020,3,monthly,9.11,$/bu,8.47,https://greenmatrix.digital/prices/oh/soybeans/
@@ -3681,6 +3723,7 @@ Ohio,OH,Soybeans,2026,6,monthly,11.9,$/bu,11.3,https://greenmatrix.digital/price
 Ohio,OH,Soybeans,2026,7,monthly,12.1,$/bu,11.6,https://greenmatrix.digital/prices/oh/soybeans/
 Ohio,OH,Soybeans,2026,8,monthly,12.4,$/bu,12.1,https://greenmatrix.digital/prices/oh/soybeans/
 Ohio,OH,Soybeans,2026,9,monthly,12.7,$/bu,12.2,https://greenmatrix.digital/prices/oh/soybeans/
+Ohio,OH,Soybeans,2026,10,monthly,12.1,$/bu,11.8,https://greenmatrix.digital/prices/oh/soybeans/
 Ohio,OH,Wheat,2020,1,monthly,5.46,$/bu,4.88,https://greenmatrix.digital/prices/oh/wheat/
 Ohio,OH,Wheat,2020,2,monthly,5.69,$/bu,4.88,https://greenmatrix.digital/prices/oh/wheat/
 Ohio,OH,Wheat,2020,3,monthly,5.62,$/bu,4.86,https://greenmatrix.digital/prices/oh/wheat/
@@ -3768,6 +3811,7 @@ Ohio,OH,Wheat,2026,6,monthly,5.7,$/bu,5.7,https://greenmatrix.digital/prices/oh/
 Ohio,OH,Wheat,2026,7,monthly,5.91,$/bu,6.06,https://greenmatrix.digital/prices/oh/wheat/
 Ohio,OH,Wheat,2026,8,monthly,6.33,$/bu,6.23,https://greenmatrix.digital/prices/oh/wheat/
 Ohio,OH,Wheat,2026,9,monthly,6.69,$/bu,6.3,https://greenmatrix.digital/prices/oh/wheat/
+Ohio,OH,Wheat,2026,10,monthly,6.63,$/bu,6.04,https://greenmatrix.digital/prices/oh/wheat/
 Oklahoma,OK,Wheat,2020,1,monthly,4.59,$/bu,4.88,https://greenmatrix.digital/prices/ok/wheat/
 Oklahoma,OK,Wheat,2020,2,monthly,4.42,$/bu,4.88,https://greenmatrix.digital/prices/ok/wheat/
 Oklahoma,OK,Wheat,2020,3,monthly,4.49,$/bu,4.86,https://greenmatrix.digital/prices/ok/wheat/
@@ -3855,6 +3899,7 @@ Oklahoma,OK,Wheat,2026,6,monthly,5.93,$/bu,5.7,https://greenmatrix.digital/price
 Oklahoma,OK,Wheat,2026,7,monthly,6.51,$/bu,6.06,https://greenmatrix.digital/prices/ok/wheat/
 Oklahoma,OK,Wheat,2026,8,monthly,6.64,$/bu,6.23,https://greenmatrix.digital/prices/ok/wheat/
 Oklahoma,OK,Wheat,2026,9,monthly,7.13,$/bu,6.3,https://greenmatrix.digital/prices/ok/wheat/
+Oklahoma,OK,Wheat,2026,10,monthly,6.28,$/bu,6.04,https://greenmatrix.digital/prices/ok/wheat/
 Oregon,OR,Wheat,2020,1,monthly,6,$/bu,4.88,https://greenmatrix.digital/prices/or/wheat/
 Oregon,OR,Wheat,2020,2,monthly,6.04,$/bu,4.88,https://greenmatrix.digital/prices/or/wheat/
 Oregon,OR,Wheat,2020,3,monthly,6.02,$/bu,4.86,https://greenmatrix.digital/prices/or/wheat/
@@ -3968,11 +4013,11 @@ Pennsylvania,PA,Corn,2025,5,monthly,4.96,$/bu,4.64,https://greenmatrix.digital/p
 Pennsylvania,PA,Corn,2025,6,monthly,4.78,$/bu,4.47,https://greenmatrix.digital/prices/pa/corn/
 Pennsylvania,PA,Corn,2025,7,monthly,4.68,$/bu,4.29,https://greenmatrix.digital/prices/pa/corn/
 Pennsylvania,PA,Corn,2025,8,monthly,4.66,$/bu,3.96,https://greenmatrix.digital/prices/pa/corn/
-Pennsylvania,PA,Corn,2025,9,monthly,4.37,$/bu,4,https://greenmatrix.digital/prices/pa/corn/
-Pennsylvania,PA,Corn,2025,10,monthly,4.34,$/bu,3.93,https://greenmatrix.digital/prices/pa/corn/
+Pennsylvania,PA,Corn,2025,9,monthly,4.39,$/bu,4,https://greenmatrix.digital/prices/pa/corn/
+Pennsylvania,PA,Corn,2025,10,monthly,4.37,$/bu,3.93,https://greenmatrix.digital/prices/pa/corn/
 Pennsylvania,PA,Corn,2025,11,monthly,4.64,$/bu,3.98,https://greenmatrix.digital/prices/pa/corn/
 Pennsylvania,PA,Corn,2025,12,monthly,4.75,$/bu,4.1,https://greenmatrix.digital/prices/pa/corn/
-Pennsylvania,PA,Corn,2025,,marketing-year average,4.6,$/bu,,https://greenmatrix.digital/prices/pa/corn/
+Pennsylvania,PA,Corn,2025,,marketing-year average,4.73,$/bu,,https://greenmatrix.digital/prices/pa/corn/
 Pennsylvania,PA,Corn,2026,1,monthly,4.68,$/bu,4.12,https://greenmatrix.digital/prices/pa/corn/
 Pennsylvania,PA,Corn,2026,2,monthly,4.85,$/bu,4.12,https://greenmatrix.digital/prices/pa/corn/
 Pennsylvania,PA,Corn,2026,3,monthly,4.86,$/bu,4.27,https://greenmatrix.digital/prices/pa/corn/
@@ -3982,6 +4027,7 @@ Pennsylvania,PA,Corn,2026,6,monthly,5.02,$/bu,4.28,https://greenmatrix.digital/p
 Pennsylvania,PA,Corn,2026,7,monthly,4.74,$/bu,4.26,https://greenmatrix.digital/prices/pa/corn/
 Pennsylvania,PA,Corn,2026,8,monthly,5.09,$/bu,4.45,https://greenmatrix.digital/prices/pa/corn/
 Pennsylvania,PA,Corn,2026,9,monthly,5.54,$/bu,4.81,https://greenmatrix.digital/prices/pa/corn/
+Pennsylvania,PA,Corn,2026,10,monthly,4.79,$/bu,4.47,https://greenmatrix.digital/prices/pa/corn/
 Pennsylvania,PA,Wheat,2020,,marketing-year average,5.87,$/bu,,https://greenmatrix.digital/prices/pa/wheat/
 Pennsylvania,PA,Wheat,2021,,marketing-year average,7.55,$/bu,,https://greenmatrix.digital/prices/pa/wheat/
 Pennsylvania,PA,Wheat,2022,,marketing-year average,7.9,$/bu,,https://greenmatrix.digital/prices/pa/wheat/
@@ -4014,6 +4060,7 @@ Pennsylvania,PA,Wheat,2026,6,monthly,7.33,$/bu,5.7,https://greenmatrix.digital/p
 Pennsylvania,PA,Wheat,2026,7,monthly,6.42,$/bu,6.06,https://greenmatrix.digital/prices/pa/wheat/
 Pennsylvania,PA,Wheat,2026,8,monthly,6.96,$/bu,6.23,https://greenmatrix.digital/prices/pa/wheat/
 Pennsylvania,PA,Wheat,2026,9,monthly,6.85,$/bu,6.3,https://greenmatrix.digital/prices/pa/wheat/
+Pennsylvania,PA,Wheat,2026,10,monthly,7.98,$/bu,6.04,https://greenmatrix.digital/prices/pa/wheat/
 South Dakota,SD,Corn,2020,1,monthly,3.56,$/bu,3.79,https://greenmatrix.digital/prices/sd/corn/
 South Dakota,SD,Corn,2020,2,monthly,3.52,$/bu,3.78,https://greenmatrix.digital/prices/sd/corn/
 South Dakota,SD,Corn,2020,3,monthly,3.42,$/bu,3.68,https://greenmatrix.digital/prices/sd/corn/
@@ -4088,11 +4135,11 @@ South Dakota,SD,Corn,2025,6,monthly,4.22,$/bu,4.47,https://greenmatrix.digital/p
 South Dakota,SD,Corn,2025,7,monthly,4.04,$/bu,4.29,https://greenmatrix.digital/prices/sd/corn/
 South Dakota,SD,Corn,2025,8,monthly,3.67,$/bu,3.96,https://greenmatrix.digital/prices/sd/corn/
 South Dakota,SD,Corn,2025,9,monthly,3.67,$/bu,4,https://greenmatrix.digital/prices/sd/corn/
-South Dakota,SD,Corn,2025,10,monthly,3.64,$/bu,3.93,https://greenmatrix.digital/prices/sd/corn/
-South Dakota,SD,Corn,2025,11,monthly,3.68,$/bu,3.98,https://greenmatrix.digital/prices/sd/corn/
-South Dakota,SD,Corn,2025,12,monthly,3.71,$/bu,4.1,https://greenmatrix.digital/prices/sd/corn/
-South Dakota,SD,Corn,2025,,marketing-year average,3.8,$/bu,,https://greenmatrix.digital/prices/sd/corn/
-South Dakota,SD,Corn,2026,1,monthly,3.76,$/bu,4.12,https://greenmatrix.digital/prices/sd/corn/
+South Dakota,SD,Corn,2025,10,monthly,3.65,$/bu,3.93,https://greenmatrix.digital/prices/sd/corn/
+South Dakota,SD,Corn,2025,11,monthly,3.69,$/bu,3.98,https://greenmatrix.digital/prices/sd/corn/
+South Dakota,SD,Corn,2025,12,monthly,3.73,$/bu,4.1,https://greenmatrix.digital/prices/sd/corn/
+South Dakota,SD,Corn,2025,,marketing-year average,3.83,$/bu,,https://greenmatrix.digital/prices/sd/corn/
+South Dakota,SD,Corn,2026,1,monthly,3.78,$/bu,4.12,https://greenmatrix.digital/prices/sd/corn/
 South Dakota,SD,Corn,2026,2,monthly,3.78,$/bu,4.12,https://greenmatrix.digital/prices/sd/corn/
 South Dakota,SD,Corn,2026,3,monthly,3.91,$/bu,4.27,https://greenmatrix.digital/prices/sd/corn/
 South Dakota,SD,Corn,2026,4,monthly,4.03,$/bu,4.31,https://greenmatrix.digital/prices/sd/corn/
@@ -4101,6 +4148,7 @@ South Dakota,SD,Corn,2026,6,monthly,3.94,$/bu,4.28,https://greenmatrix.digital/p
 South Dakota,SD,Corn,2026,7,monthly,3.96,$/bu,4.26,https://greenmatrix.digital/prices/sd/corn/
 South Dakota,SD,Corn,2026,8,monthly,4.13,$/bu,4.45,https://greenmatrix.digital/prices/sd/corn/
 South Dakota,SD,Corn,2026,9,monthly,4.59,$/bu,4.81,https://greenmatrix.digital/prices/sd/corn/
+South Dakota,SD,Corn,2026,10,monthly,4.25,$/bu,4.47,https://greenmatrix.digital/prices/sd/corn/
 South Dakota,SD,Soybeans,2020,1,monthly,8.51,$/bu,8.84,https://greenmatrix.digital/prices/sd/soybeans/
 South Dakota,SD,Soybeans,2020,2,monthly,8.26,$/bu,8.6,https://greenmatrix.digital/prices/sd/soybeans/
 South Dakota,SD,Soybeans,2020,3,monthly,8.13,$/bu,8.47,https://greenmatrix.digital/prices/sd/soybeans/
@@ -4188,6 +4236,7 @@ South Dakota,SD,Soybeans,2026,6,monthly,10.8,$/bu,11.3,https://greenmatrix.digit
 South Dakota,SD,Soybeans,2026,7,monthly,11.3,$/bu,11.6,https://greenmatrix.digital/prices/sd/soybeans/
 South Dakota,SD,Soybeans,2026,8,monthly,11.9,$/bu,12.1,https://greenmatrix.digital/prices/sd/soybeans/
 South Dakota,SD,Soybeans,2026,9,monthly,12.2,$/bu,12.2,https://greenmatrix.digital/prices/sd/soybeans/
+South Dakota,SD,Soybeans,2026,10,monthly,11.8,$/bu,11.8,https://greenmatrix.digital/prices/sd/soybeans/
 South Dakota,SD,Wheat,2020,1,monthly,4.66,$/bu,4.88,https://greenmatrix.digital/prices/sd/wheat/
 South Dakota,SD,Wheat,2020,2,monthly,4.85,$/bu,4.88,https://greenmatrix.digital/prices/sd/wheat/
 South Dakota,SD,Wheat,2020,3,monthly,4.81,$/bu,4.86,https://greenmatrix.digital/prices/sd/wheat/
@@ -4275,6 +4324,7 @@ South Dakota,SD,Wheat,2026,6,monthly,5.64,$/bu,5.7,https://greenmatrix.digital/p
 South Dakota,SD,Wheat,2026,7,monthly,5.94,$/bu,6.06,https://greenmatrix.digital/prices/sd/wheat/
 South Dakota,SD,Wheat,2026,8,monthly,6.34,$/bu,6.23,https://greenmatrix.digital/prices/sd/wheat/
 South Dakota,SD,Wheat,2026,9,monthly,6.57,$/bu,6.3,https://greenmatrix.digital/prices/sd/wheat/
+South Dakota,SD,Wheat,2026,10,monthly,6.25,$/bu,6.04,https://greenmatrix.digital/prices/sd/wheat/
 Tennessee,TN,Corn,2020,1,monthly,3.76,$/bu,3.79,https://greenmatrix.digital/prices/tn/corn/
 Tennessee,TN,Corn,2020,2,monthly,3.97,$/bu,3.78,https://greenmatrix.digital/prices/tn/corn/
 Tennessee,TN,Corn,2020,3,monthly,4.02,$/bu,3.68,https://greenmatrix.digital/prices/tn/corn/
@@ -4348,11 +4398,11 @@ Tennessee,TN,Corn,2025,5,monthly,5.23,$/bu,4.64,https://greenmatrix.digital/pric
 Tennessee,TN,Corn,2025,6,monthly,4.75,$/bu,4.47,https://greenmatrix.digital/prices/tn/corn/
 Tennessee,TN,Corn,2025,7,monthly,4.73,$/bu,4.29,https://greenmatrix.digital/prices/tn/corn/
 Tennessee,TN,Corn,2025,8,monthly,4.3,$/bu,3.96,https://greenmatrix.digital/prices/tn/corn/
-Tennessee,TN,Corn,2025,9,monthly,4.18,$/bu,4,https://greenmatrix.digital/prices/tn/corn/
+Tennessee,TN,Corn,2025,9,monthly,4.16,$/bu,4,https://greenmatrix.digital/prices/tn/corn/
 Tennessee,TN,Corn,2025,10,monthly,4.26,$/bu,3.93,https://greenmatrix.digital/prices/tn/corn/
 Tennessee,TN,Corn,2025,11,monthly,4.4,$/bu,3.98,https://greenmatrix.digital/prices/tn/corn/
 Tennessee,TN,Corn,2025,12,monthly,4.58,$/bu,4.1,https://greenmatrix.digital/prices/tn/corn/
-Tennessee,TN,Corn,2025,,marketing-year average,4.4,$/bu,,https://greenmatrix.digital/prices/tn/corn/
+Tennessee,TN,Corn,2025,,marketing-year average,4.46,$/bu,,https://greenmatrix.digital/prices/tn/corn/
 Tennessee,TN,Corn,2026,1,monthly,4.71,$/bu,4.12,https://greenmatrix.digital/prices/tn/corn/
 Tennessee,TN,Corn,2026,2,monthly,4.59,$/bu,4.12,https://greenmatrix.digital/prices/tn/corn/
 Tennessee,TN,Corn,2026,3,monthly,4.75,$/bu,4.27,https://greenmatrix.digital/prices/tn/corn/
@@ -4362,6 +4412,7 @@ Tennessee,TN,Corn,2026,6,monthly,4.66,$/bu,4.28,https://greenmatrix.digital/pric
 Tennessee,TN,Corn,2026,7,monthly,4.86,$/bu,4.26,https://greenmatrix.digital/prices/tn/corn/
 Tennessee,TN,Corn,2026,8,monthly,4.9,$/bu,4.45,https://greenmatrix.digital/prices/tn/corn/
 Tennessee,TN,Corn,2026,9,monthly,4.97,$/bu,4.81,https://greenmatrix.digital/prices/tn/corn/
+Tennessee,TN,Corn,2026,10,monthly,4.95,$/bu,4.47,https://greenmatrix.digital/prices/tn/corn/
 Tennessee,TN,Cotton,2020,1,monthly,0.586,$/lb,0.597,https://greenmatrix.digital/prices/tn/cotton/
 Tennessee,TN,Cotton,2020,2,monthly,0.601,$/lb,0.606,https://greenmatrix.digital/prices/tn/cotton/
 Tennessee,TN,Cotton,2020,3,monthly,0.594,$/lb,0.576,https://greenmatrix.digital/prices/tn/cotton/
@@ -4501,6 +4552,7 @@ Tennessee,TN,Soybeans,2026,6,monthly,11.4,$/bu,11.3,https://greenmatrix.digital/
 Tennessee,TN,Soybeans,2026,7,monthly,12,$/bu,11.6,https://greenmatrix.digital/prices/tn/soybeans/
 Tennessee,TN,Soybeans,2026,8,monthly,12,$/bu,12.1,https://greenmatrix.digital/prices/tn/soybeans/
 Tennessee,TN,Soybeans,2026,9,monthly,12,$/bu,12.2,https://greenmatrix.digital/prices/tn/soybeans/
+Tennessee,TN,Soybeans,2026,10,monthly,12.2,$/bu,11.8,https://greenmatrix.digital/prices/tn/soybeans/
 Texas,TX,Corn,2020,1,monthly,4.28,$/bu,3.79,https://greenmatrix.digital/prices/tx/corn/
 Texas,TX,Corn,2020,2,monthly,4.41,$/bu,3.78,https://greenmatrix.digital/prices/tx/corn/
 Texas,TX,Corn,2020,3,monthly,4.24,$/bu,3.68,https://greenmatrix.digital/prices/tx/corn/
@@ -4576,18 +4628,19 @@ Texas,TX,Corn,2025,7,monthly,5,$/bu,4.29,https://greenmatrix.digital/prices/tx/c
 Texas,TX,Corn,2025,8,monthly,4.29,$/bu,3.96,https://greenmatrix.digital/prices/tx/corn/
 Texas,TX,Corn,2025,9,monthly,4.49,$/bu,4,https://greenmatrix.digital/prices/tx/corn/
 Texas,TX,Corn,2025,10,monthly,4.56,$/bu,3.93,https://greenmatrix.digital/prices/tx/corn/
-Texas,TX,Corn,2025,11,monthly,4.56,$/bu,3.98,https://greenmatrix.digital/prices/tx/corn/
+Texas,TX,Corn,2025,11,monthly,4.57,$/bu,3.98,https://greenmatrix.digital/prices/tx/corn/
 Texas,TX,Corn,2025,12,monthly,4.46,$/bu,4.1,https://greenmatrix.digital/prices/tx/corn/
-Texas,TX,Corn,2025,,marketing-year average,4.6,$/bu,,https://greenmatrix.digital/prices/tx/corn/
+Texas,TX,Corn,2025,,marketing-year average,4.59,$/bu,,https://greenmatrix.digital/prices/tx/corn/
 Texas,TX,Corn,2026,1,monthly,4.8,$/bu,4.12,https://greenmatrix.digital/prices/tx/corn/
 Texas,TX,Corn,2026,2,monthly,4.45,$/bu,4.12,https://greenmatrix.digital/prices/tx/corn/
-Texas,TX,Corn,2026,3,monthly,4.85,$/bu,4.27,https://greenmatrix.digital/prices/tx/corn/
+Texas,TX,Corn,2026,3,monthly,4.84,$/bu,4.27,https://greenmatrix.digital/prices/tx/corn/
 Texas,TX,Corn,2026,4,monthly,4.88,$/bu,4.31,https://greenmatrix.digital/prices/tx/corn/
 Texas,TX,Corn,2026,5,monthly,4.86,$/bu,4.48,https://greenmatrix.digital/prices/tx/corn/
 Texas,TX,Corn,2026,6,monthly,4.96,$/bu,4.28,https://greenmatrix.digital/prices/tx/corn/
 Texas,TX,Corn,2026,7,monthly,4.37,$/bu,4.26,https://greenmatrix.digital/prices/tx/corn/
 Texas,TX,Corn,2026,8,monthly,4.83,$/bu,4.45,https://greenmatrix.digital/prices/tx/corn/
 Texas,TX,Corn,2026,9,monthly,4.71,$/bu,4.81,https://greenmatrix.digital/prices/tx/corn/
+Texas,TX,Corn,2026,10,monthly,4.81,$/bu,4.47,https://greenmatrix.digital/prices/tx/corn/
 Texas,TX,Cotton,2020,1,monthly,0.586,$/lb,0.597,https://greenmatrix.digital/prices/tx/cotton/
 Texas,TX,Cotton,2020,2,monthly,0.583,$/lb,0.606,https://greenmatrix.digital/prices/tx/cotton/
 Texas,TX,Cotton,2020,3,monthly,0.538,$/lb,0.576,https://greenmatrix.digital/prices/tx/cotton/
@@ -4671,6 +4724,7 @@ Texas,TX,Cotton,2026,6,monthly,0.688,$/lb,0.655,https://greenmatrix.digital/pric
 Texas,TX,Cotton,2026,7,monthly,0.706,$/lb,0.674,https://greenmatrix.digital/prices/tx/cotton/
 Texas,TX,Cotton,2026,8,monthly,0.726,$/lb,0.667,https://greenmatrix.digital/prices/tx/cotton/
 Texas,TX,Cotton,2026,9,monthly,0.759,$/lb,0.733,https://greenmatrix.digital/prices/tx/cotton/
+Texas,TX,Cotton,2026,10,monthly,0.769,$/lb,0.766,https://greenmatrix.digital/prices/tx/cotton/
 Texas,TX,Wheat,2020,1,monthly,5.02,$/bu,4.88,https://greenmatrix.digital/prices/tx/wheat/
 Texas,TX,Wheat,2020,2,monthly,5.03,$/bu,4.88,https://greenmatrix.digital/prices/tx/wheat/
 Texas,TX,Wheat,2020,3,monthly,5.24,$/bu,4.86,https://greenmatrix.digital/prices/tx/wheat/
@@ -4755,6 +4809,7 @@ Texas,TX,Wheat,2026,6,monthly,5.15,$/bu,5.7,https://greenmatrix.digital/prices/t
 Texas,TX,Wheat,2026,7,monthly,5.84,$/bu,6.06,https://greenmatrix.digital/prices/tx/wheat/
 Texas,TX,Wheat,2026,8,monthly,6.25,$/bu,6.23,https://greenmatrix.digital/prices/tx/wheat/
 Texas,TX,Wheat,2026,9,monthly,5.93,$/bu,6.3,https://greenmatrix.digital/prices/tx/wheat/
+Texas,TX,Wheat,2026,10,monthly,6.41,$/bu,6.04,https://greenmatrix.digital/prices/tx/wheat/
 Washington,WA,Wheat,2020,1,monthly,5.63,$/bu,4.88,https://greenmatrix.digital/prices/wa/wheat/
 Washington,WA,Wheat,2020,2,monthly,5.75,$/bu,4.88,https://greenmatrix.digital/prices/wa/wheat/
 Washington,WA,Wheat,2020,3,monthly,5.68,$/bu,4.86,https://greenmatrix.digital/prices/wa/wheat/
@@ -4842,6 +4897,7 @@ Washington,WA,Wheat,2026,6,monthly,5.74,$/bu,5.7,https://greenmatrix.digital/pri
 Washington,WA,Wheat,2026,7,monthly,5.88,$/bu,6.06,https://greenmatrix.digital/prices/wa/wheat/
 Washington,WA,Wheat,2026,8,monthly,5.99,$/bu,6.23,https://greenmatrix.digital/prices/wa/wheat/
 Washington,WA,Wheat,2026,9,monthly,5.81,$/bu,6.3,https://greenmatrix.digital/prices/wa/wheat/
+Washington,WA,Wheat,2026,10,monthly,5.52,$/bu,6.04,https://greenmatrix.digital/prices/wa/wheat/
 Wisconsin,WI,Corn,2020,1,monthly,3.66,$/bu,3.79,https://greenmatrix.digital/prices/wi/corn/
 Wisconsin,WI,Corn,2020,2,monthly,3.66,$/bu,3.78,https://greenmatrix.digital/prices/wi/corn/
 Wisconsin,WI,Corn,2020,3,monthly,3.51,$/bu,3.68,https://greenmatrix.digital/prices/wi/corn/
@@ -4916,10 +4972,10 @@ Wisconsin,WI,Corn,2025,6,monthly,4.44,$/bu,4.47,https://greenmatrix.digital/pric
 Wisconsin,WI,Corn,2025,7,monthly,4.28,$/bu,4.29,https://greenmatrix.digital/prices/wi/corn/
 Wisconsin,WI,Corn,2025,8,monthly,3.95,$/bu,3.96,https://greenmatrix.digital/prices/wi/corn/
 Wisconsin,WI,Corn,2025,9,monthly,3.98,$/bu,4,https://greenmatrix.digital/prices/wi/corn/
-Wisconsin,WI,Corn,2025,10,monthly,3.79,$/bu,3.93,https://greenmatrix.digital/prices/wi/corn/
+Wisconsin,WI,Corn,2025,10,monthly,3.8,$/bu,3.93,https://greenmatrix.digital/prices/wi/corn/
 Wisconsin,WI,Corn,2025,11,monthly,3.86,$/bu,3.98,https://greenmatrix.digital/prices/wi/corn/
 Wisconsin,WI,Corn,2025,12,monthly,3.94,$/bu,4.1,https://greenmatrix.digital/prices/wi/corn/
-Wisconsin,WI,Corn,2025,,marketing-year average,4.05,$/bu,,https://greenmatrix.digital/prices/wi/corn/
+Wisconsin,WI,Corn,2025,,marketing-year average,4.03,$/bu,,https://greenmatrix.digital/prices/wi/corn/
 Wisconsin,WI,Corn,2026,1,monthly,3.95,$/bu,4.12,https://greenmatrix.digital/prices/wi/corn/
 Wisconsin,WI,Corn,2026,2,monthly,3.96,$/bu,4.12,https://greenmatrix.digital/prices/wi/corn/
 Wisconsin,WI,Corn,2026,3,monthly,4.1,$/bu,4.27,https://greenmatrix.digital/prices/wi/corn/
@@ -4929,6 +4985,7 @@ Wisconsin,WI,Corn,2026,6,monthly,4.2,$/bu,4.28,https://greenmatrix.digital/price
 Wisconsin,WI,Corn,2026,7,monthly,4.16,$/bu,4.26,https://greenmatrix.digital/prices/wi/corn/
 Wisconsin,WI,Corn,2026,8,monthly,4.28,$/bu,4.45,https://greenmatrix.digital/prices/wi/corn/
 Wisconsin,WI,Corn,2026,9,monthly,4.57,$/bu,4.81,https://greenmatrix.digital/prices/wi/corn/
+Wisconsin,WI,Corn,2026,10,monthly,4.31,$/bu,4.47,https://greenmatrix.digital/prices/wi/corn/
 Wisconsin,WI,Soybeans,2020,1,monthly,8.63,$/bu,8.84,https://greenmatrix.digital/prices/wi/soybeans/
 Wisconsin,WI,Soybeans,2020,2,monthly,8.45,$/bu,8.6,https://greenmatrix.digital/prices/wi/soybeans/
 Wisconsin,WI,Soybeans,2020,3,monthly,8.3,$/bu,8.47,https://greenmatrix.digital/prices/wi/soybeans/
@@ -5016,3 +5073,4 @@ Wisconsin,WI,Soybeans,2026,6,monthly,11.1,$/bu,11.3,https://greenmatrix.digital/
 Wisconsin,WI,Soybeans,2026,7,monthly,11.2,$/bu,11.6,https://greenmatrix.digital/prices/wi/soybeans/
 Wisconsin,WI,Soybeans,2026,8,monthly,11.4,$/bu,12.1,https://greenmatrix.digital/prices/wi/soybeans/
 Wisconsin,WI,Soybeans,2026,9,monthly,11.9,$/bu,12.2,https://greenmatrix.digital/prices/wi/soybeans/
+Wisconsin,WI,Soybeans,2026,10,monthly,11.6,$/bu,11.8,https://greenmatrix.digital/prices/wi/soybeans/
