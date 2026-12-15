@@ -38,7 +38,7 @@ Alabama,AL,Cotton,2022,833000,480-lb bales,435000,430000,930,lb/acre,YEAR
 Alabama,AL,Cotton,2023,730000,480-lb bales,380000,374000,937,lb/acre,YEAR
 Alabama,AL,Cotton,2024,673000,480-lb bales,400000,396000,816,lb/acre,YEAR
 Alabama,AL,Cotton,2025,563000,480-lb bales,290000,285000,948,lb/acre,YEAR
-Alabama,AL,Cotton,2026,660000,480-lb bales,375000,370000,856,lb/acre,YEAR - NOV FORECAST
+Alabama,AL,Cotton,2026,620000,480-lb bales,375000,370000,804,lb/acre,YEAR - NOV FORECAST
 Alabama,AL,Sorghum,2007,240000,bu,12000,6000,40,bu/acre,YEAR
 Alabama,AL,Sorghum,2008,318000,bu,12000,6000,53,bu/acre,YEAR
 Alabama,AL,Soybeans,2007,3885000,bu,190000,185000,21,bu/acre,YEAR
@@ -212,7 +212,7 @@ Arizona,AZ,Cotton,2022,308000,480-lb bales,102000,100400,1473,lb/acre,YEAR
 Arizona,AZ,Cotton,2023,238000,480-lb bales,92000,90900,1257,lb/acre,YEAR
 Arizona,AZ,Cotton,2024,287000,480-lb bales,110000,109000,1264,lb/acre,YEAR
 Arizona,AZ,Cotton,2025,285000,480-lb bales,102500,101500,1348,lb/acre,YEAR
-Arizona,AZ,Cotton,2026,280000,480-lb bales,95000,94000,1430,lb/acre,YEAR - NOV FORECAST
+Arizona,AZ,Cotton,2026,255000,480-lb bales,95000,94000,1302,lb/acre,YEAR - NOV FORECAST
 Arizona,AZ,Sorghum,2007,1800000,bu,42000,20000,90,bu/acre,YEAR
 Arizona,AZ,Sorghum,2008,2430000,bu,57000,27000,90,bu/acre,YEAR
 Arizona,AZ,Sorghum,2009,595000,bu,34000,7000,85,bu/acre,YEAR
@@ -280,7 +280,7 @@ California,CA,Cotton,2022,445000,480-lb bales,134000,132500,1612,lb/acre,YEAR
 California,CA,Cotton,2023,284000,480-lb bales,98000,94800,1438,lb/acre,YEAR
 California,CA,Cotton,2024,441000,480-lb bales,167000,163700,1293,lb/acre,YEAR
 California,CA,Cotton,2025,401000,480-lb bales,110000,108900,1767,lb/acre,YEAR
-California,CA,Cotton,2026,355000,480-lb bales,105000,103700,1643,lb/acre,YEAR - NOV FORECAST
+California,CA,Cotton,2026,325000,480-lb bales,105000,103700,1504,lb/acre,YEAR - NOV FORECAST
 California,CA,Sorghum,2007,850000,bu,39000,10000,85,bu/acre,YEAR
 California,CA,Sorghum,2008,855000,bu,47000,9000,95,bu/acre,YEAR
 California,CA,Wheat,2007,29465000,bu,640000,345000,85.4,bu/acre,YEAR
@@ -461,7 +461,7 @@ Florida,FL,Cotton,2022,165000,480-lb bales,106000,103000,769,lb/acre,YEAR
 Florida,FL,Cotton,2023,111000,480-lb bales,89000,87000,612,lb/acre,YEAR
 Florida,FL,Cotton,2024,119000,480-lb bales,85000,82000,697,lb/acre,YEAR
 Florida,FL,Cotton,2025,110000,480-lb bales,61000,60000,880,lb/acre,YEAR
-Florida,FL,Cotton,2026,110000,480-lb bales,76000,74000,714,lb/acre,YEAR - NOV FORECAST
+Florida,FL,Cotton,2026,90000,480-lb bales,76000,74000,584,lb/acre,YEAR - NOV FORECAST
 Florida,FL,Soybeans,2007,288000,bu,14000,12000,24,bu/acre,YEAR
 Florida,FL,Soybeans,2008,1102000,bu,32000,29000,38,bu/acre,YEAR
 Florida,FL,Soybeans,2009,1292000,bu,37000,34000,38,bu/acre,YEAR
@@ -525,7 +525,7 @@ Georgia,GA,Cotton,2022,2650000,480-lb bales,1290000,1270000,1002,lb/acre,YEAR
 Georgia,GA,Cotton,2023,2175000,480-lb bales,1110000,1100000,949,lb/acre,YEAR
 Georgia,GA,Cotton,2024,1930000,480-lb bales,1100000,1080000,858,lb/acre,YEAR
 Georgia,GA,Cotton,2025,1775000,480-lb bales,835000,825000,1033,lb/acre,YEAR
-Georgia,GA,Cotton,2026,2000000,480-lb bales,1040000,1030000,932,lb/acre,YEAR - NOV FORECAST
+Georgia,GA,Cotton,2026,1950000,480-lb bales,1040000,1030000,909,lb/acre,YEAR - NOV FORECAST
 Georgia,GA,Sorghum,2007,2070000,bu,65000,45000,46,bu/acre,YEAR
 Georgia,GA,Sorghum,2008,1980000,bu,60000,44000,45,bu/acre,YEAR
 Georgia,GA,Sorghum,2009,2120000,bu,55000,40000,53,bu/acre,YEAR
@@ -841,7 +841,7 @@ Kansas,KS,Cotton,2022,166000,480-lb bales,163000,136000,586,lb/acre,YEAR
 Kansas,KS,Cotton,2023,149000,480-lb bales,112000,93000,769,lb/acre,YEAR
 Kansas,KS,Cotton,2024,201000,480-lb bales,131000,124000,778,lb/acre,YEAR
 Kansas,KS,Cotton,2025,155000,480-lb bales,102000,77000,966,lb/acre,YEAR
-Kansas,KS,Cotton,2026,80000,480-lb bales,87000,77000,499,lb/acre,YEAR - NOV FORECAST
+Kansas,KS,Cotton,2026,85000,480-lb bales,87000,77000,530,lb/acre,YEAR - NOV FORECAST
 Kansas,KS,Sorghum,2007,209350000,bu,2800000,2650000,79,bu/acre,YEAR
 Kansas,KS,Sorghum,2008,218400000,bu,3000000,2800000,78,bu/acre,YEAR
 Kansas,KS,Sorghum,2009,224400000,bu,2700000,2550000,88,bu/acre,YEAR
@@ -1267,7 +1267,7 @@ Missouri,MO,Cotton,2022,878000,480-lb bales,360000,340000,1240,lb/acre,YEAR
 Missouri,MO,Cotton,2023,936000,480-lb bales,335000,330000,1361,lb/acre,YEAR
 Missouri,MO,Cotton,2024,1045000,480-lb bales,400000,380000,1320,lb/acre,YEAR
 Missouri,MO,Cotton,2025,768000,480-lb bales,355000,340000,1084,lb/acre,YEAR
-Missouri,MO,Cotton,2026,850000,480-lb bales,315000,305000,1338,lb/acre,YEAR - NOV FORECAST
+Missouri,MO,Cotton,2026,830000,480-lb bales,315000,305000,1306,lb/acre,YEAR - NOV FORECAST
 Missouri,MO,Sorghum,2007,9600000,bu,110000,100000,96,bu/acre,YEAR
 Missouri,MO,Sorghum,2008,7760000,bu,90000,80000,97,bu/acre,YEAR
 Missouri,MO,Sorghum,2009,3698000,bu,50000,43000,86,bu/acre,YEAR
@@ -1490,7 +1490,7 @@ North Carolina,NC,Cotton,2022,1005000,480-lb bales,470000,460000,1049,lb/acre,YE
 North Carolina,NC,Cotton,2023,719000,480-lb bales,380000,370000,933,lb/acre,YEAR
 North Carolina,NC,Cotton,2024,783000,480-lb bales,410000,400000,940,lb/acre,YEAR
 North Carolina,NC,Cotton,2025,639000,480-lb bales,285000,275000,1115,lb/acre,YEAR
-North Carolina,NC,Cotton,2026,780000,480-lb bales,350000,340000,1101,lb/acre,YEAR - NOV FORECAST
+North Carolina,NC,Cotton,2026,730000,480-lb bales,350000,340000,1031,lb/acre,YEAR - NOV FORECAST
 North Carolina,NC,Sorghum,2007,440000,bu,12000,8000,55,bu/acre,YEAR
 North Carolina,NC,Sorghum,2008,728000,bu,16000,13000,56,bu/acre,YEAR
 North Carolina,NC,Sorghum,2016,2035000,bu,45000,37000,55,bu/acre,YEAR
@@ -1974,7 +1974,7 @@ Oklahoma,OK,Cotton,2022,304000,480-lb bales,660000,220000,663,lb/acre,YEAR
 Oklahoma,OK,Cotton,2023,210000,480-lb bales,420000,180000,560,lb/acre,YEAR
 Oklahoma,OK,Cotton,2024,270000,480-lb bales,435000,185000,701,lb/acre,YEAR
 Oklahoma,OK,Cotton,2025,665000,480-lb bales,390000,350000,912,lb/acre,YEAR
-Oklahoma,OK,Cotton,2026,200000,480-lb bales,510000,320000,300,lb/acre,YEAR - NOV FORECAST
+Oklahoma,OK,Cotton,2026,240000,480-lb bales,510000,320000,360,lb/acre,YEAR - NOV FORECAST
 Oklahoma,OK,Sorghum,2007,12320000,bu,240000,220000,56,bu/acre,YEAR
 Oklahoma,OK,Sorghum,2008,13950000,bu,350000,310000,45,bu/acre,YEAR
 Oklahoma,OK,Sorghum,2009,12320000,bu,250000,220000,56,bu/acre,YEAR
@@ -2381,7 +2381,7 @@ Tennessee,TN,Cotton,2022,713000,480-lb bales,335000,325000,1053,lb/acre,YEAR
 Tennessee,TN,Cotton,2023,677000,480-lb bales,265000,260000,1250,lb/acre,YEAR
 Tennessee,TN,Cotton,2024,548000,480-lb bales,265000,250000,1052,lb/acre,YEAR
 Tennessee,TN,Cotton,2025,352000,480-lb bales,205000,190000,889,lb/acre,YEAR
-Tennessee,TN,Cotton,2026,450000,480-lb bales,195000,190000,1137,lb/acre,YEAR - NOV FORECAST
+Tennessee,TN,Cotton,2026,490000,480-lb bales,195000,190000,1238,lb/acre,YEAR - NOV FORECAST
 Tennessee,TN,Sorghum,2007,1230000,bu,18000,15000,82,bu/acre,YEAR
 Tennessee,TN,Sorghum,2008,2002000,bu,26000,22000,91,bu/acre,YEAR
 Tennessee,TN,Soybeans,2007,19190000,bu,1080000,1010000,19,bu/acre,YEAR
@@ -2463,7 +2463,7 @@ Texas,TX,Cotton,2022,3104000,480-lb bales,7883000,2029000,734,lb/acre,YEAR
 Texas,TX,Cotton,2023,2733000,480-lb bales,5579000,2123000,618,lb/acre,YEAR
 Texas,TX,Cotton,2024,4081000,480-lb bales,5983000,2930000,669,lb/acre,YEAR
 Texas,TX,Cotton,2025,5265000,480-lb bales,5321000,4019000,629,lb/acre,YEAR
-Texas,TX,Cotton,2026,4143000,480-lb bales,5928000,3925000,507,lb/acre,YEAR - NOV FORECAST
+Texas,TX,Cotton,2026,3743000,480-lb bales,5928000,3925000,458,lb/acre,YEAR - NOV FORECAST
 Texas,TX,Sorghum,2007,159250000,bu,2750000,2450000,65,bu/acre,YEAR
 Texas,TX,Sorghum,2008,158600000,bu,3500000,3050000,52,bu/acre,YEAR
 Texas,TX,Sorghum,2009,98400000,bu,2700000,2050000,48,bu/acre,YEAR
@@ -2563,7 +2563,7 @@ US,US,Cotton,2022,14468000,480-lb bales,13749000,7289600,953,lb/acre,YEAR
 US,US,Cotton,2023,12066000,480-lb bales,10230000,6438500,900,lb/acre,YEAR
 US,US,Cotton,2024,14410000,480-lb bales,11184000,7756200,892,lb/acre,YEAR
 US,US,Cotton,2025,13897000,480-lb bales,9282500,7827300,852,lb/acre,YEAR
-US,US,Cotton,2026,13175000,480-lb bales,10447000,8164400,775,lb/acre,YEAR - NOV FORECAST
+US,US,Cotton,2026,12645000,480-lb bales,10447000,8164400,743,lb/acre,YEAR - NOV FORECAST
 US,US,Sorghum,2007,497445000,bu,7712000,6792000,73.2,bu/acre,YEAR
 US,US,Sorghum,2008,475855000,bu,8404000,7312000,65.1,bu/acre,YEAR
 US,US,Sorghum,2009,381605000,bu,6599000,5502000,69.4,bu/acre,YEAR
@@ -2702,7 +2702,7 @@ Virginia,VA,Cotton,2022,212000,480-lb bales,91000,90000,1131,lb/acre,YEAR
 Virginia,VA,Cotton,2023,187000,480-lb bales,81000,80000,1122,lb/acre,YEAR
 Virginia,VA,Cotton,2024,213000,480-lb bales,91000,90000,1136,lb/acre,YEAR
 Virginia,VA,Cotton,2025,169000,480-lb bales,73000,72000,1127,lb/acre,YEAR
-Virginia,VA,Cotton,2026,160000,480-lb bales,75000,74000,1038,lb/acre,YEAR - NOV FORECAST
+Virginia,VA,Cotton,2026,180000,480-lb bales,75000,74000,1168,lb/acre,YEAR - NOV FORECAST
 Virginia,VA,Soybeans,2007,13750000,bu,510000,500000,27.5,bu/acre,YEAR
 Virginia,VA,Soybeans,2008,18240000,bu,580000,570000,32,bu/acre,YEAR
 Virginia,VA,Soybeans,2009,21090000,bu,580000,570000,37,bu/acre,YEAR

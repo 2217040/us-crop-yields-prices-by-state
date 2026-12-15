@@ -12,7 +12,7 @@ Alabama,AL,Cotton,2022,930,lb/acre,953,YEAR,no,https://greenmatrix.digital/crop/
 Alabama,AL,Cotton,2023,937,lb/acre,900,YEAR,no,https://greenmatrix.digital/crop/al/cotton/
 Alabama,AL,Cotton,2024,816,lb/acre,892,YEAR,no,https://greenmatrix.digital/crop/al/cotton/
 Alabama,AL,Cotton,2025,948,lb/acre,852,YEAR,no,https://greenmatrix.digital/crop/al/cotton/
-Alabama,AL,Cotton,2026,856,lb/acre,775,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/al/cotton/
+Alabama,AL,Cotton,2026,804,lb/acre,743,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/al/cotton/
 Alabama,AL,Soybeans,2020,41,bu/acre,51,YEAR,no,https://greenmatrix.digital/crop/al/soybeans/
 Alabama,AL,Soybeans,2021,46,bu/acre,51.7,YEAR,no,https://greenmatrix.digital/crop/al/soybeans/
 Alabama,AL,Soybeans,2022,41,bu/acre,49.6,YEAR,no,https://greenmatrix.digital/crop/al/soybeans/
@@ -40,7 +40,7 @@ Arkansas,AR,Cotton,2022,1189,lb/acre,953,YEAR,no,https://greenmatrix.digital/cro
 Arkansas,AR,Cotton,2023,1295,lb/acre,900,YEAR,no,https://greenmatrix.digital/crop/ar/cotton/
 Arkansas,AR,Cotton,2024,1341,lb/acre,892,YEAR,no,https://greenmatrix.digital/crop/ar/cotton/
 Arkansas,AR,Cotton,2025,1239,lb/acre,852,YEAR,no,https://greenmatrix.digital/crop/ar/cotton/
-Arkansas,AR,Cotton,2026,1384,lb/acre,775,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/ar/cotton/
+Arkansas,AR,Cotton,2026,1384,lb/acre,743,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/ar/cotton/
 Arkansas,AR,Soybeans,2020,51.5,bu/acre,51,YEAR,no,https://greenmatrix.digital/crop/ar/soybeans/
 Arkansas,AR,Soybeans,2021,52,bu/acre,51.7,YEAR,no,https://greenmatrix.digital/crop/ar/soybeans/
 Arkansas,AR,Soybeans,2022,52,bu/acre,49.6,YEAR,no,https://greenmatrix.digital/crop/ar/soybeans/
@@ -67,7 +67,7 @@ California,CA,Cotton,2022,1612,lb/acre,953,YEAR,no,https://greenmatrix.digital/c
 California,CA,Cotton,2023,1438,lb/acre,900,YEAR,no,https://greenmatrix.digital/crop/ca/cotton/
 California,CA,Cotton,2024,1293,lb/acre,892,YEAR,no,https://greenmatrix.digital/crop/ca/cotton/
 California,CA,Cotton,2025,1767,lb/acre,852,YEAR,no,https://greenmatrix.digital/crop/ca/cotton/
-California,CA,Cotton,2026,1643,lb/acre,775,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/ca/cotton/
+California,CA,Cotton,2026,1504,lb/acre,743,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/ca/cotton/
 California,CA,Wheat,2020,77.2,bu/acre,49.7,YEAR,no,https://greenmatrix.digital/crop/ca/wheat/
 California,CA,Wheat,2021,87.1,bu/acre,44.3,YEAR,no,https://greenmatrix.digital/crop/ca/wheat/
 California,CA,Wheat,2022,85.3,bu/acre,46.5,YEAR,no,https://greenmatrix.digital/crop/ca/wheat/
@@ -109,7 +109,7 @@ Georgia,GA,Cotton,2022,1002,lb/acre,953,YEAR,no,https://greenmatrix.digital/crop
 Georgia,GA,Cotton,2023,949,lb/acre,900,YEAR,no,https://greenmatrix.digital/crop/ga/cotton/
 Georgia,GA,Cotton,2024,858,lb/acre,892,YEAR,no,https://greenmatrix.digital/crop/ga/cotton/
 Georgia,GA,Cotton,2025,1033,lb/acre,852,YEAR,no,https://greenmatrix.digital/crop/ga/cotton/
-Georgia,GA,Cotton,2026,932,lb/acre,775,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/ga/cotton/
+Georgia,GA,Cotton,2026,909,lb/acre,743,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/ga/cotton/
 Georgia,GA,Soybeans,2020,41,bu/acre,51,YEAR,no,https://greenmatrix.digital/crop/ga/soybeans/
 Georgia,GA,Soybeans,2021,46,bu/acre,51.7,YEAR,no,https://greenmatrix.digital/crop/ga/soybeans/
 Georgia,GA,Soybeans,2022,41,bu/acre,49.6,YEAR,no,https://greenmatrix.digital/crop/ga/soybeans/
@@ -207,7 +207,7 @@ Kansas,KS,Cotton,2022,586,lb/acre,953,YEAR,no,https://greenmatrix.digital/crop/k
 Kansas,KS,Cotton,2023,769,lb/acre,900,YEAR,no,https://greenmatrix.digital/crop/ks/cotton/
 Kansas,KS,Cotton,2024,778,lb/acre,892,YEAR,no,https://greenmatrix.digital/crop/ks/cotton/
 Kansas,KS,Cotton,2025,966,lb/acre,852,YEAR,no,https://greenmatrix.digital/crop/ks/cotton/
-Kansas,KS,Cotton,2026,499,lb/acre,775,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/ks/cotton/
+Kansas,KS,Cotton,2026,530,lb/acre,743,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/ks/cotton/
 Kansas,KS,Sorghum,2020,85,bu/acre,73.2,YEAR,no,https://greenmatrix.digital/crop/ks/sorghum/
 Kansas,KS,Sorghum,2021,78,bu/acre,69,YEAR,no,https://greenmatrix.digital/crop/ks/sorghum/
 Kansas,KS,Sorghum,2022,39,bu/acre,41.1,YEAR,no,https://greenmatrix.digital/crop/ks/sorghum/
@@ -263,7 +263,7 @@ Louisiana,LA,Cotton,2022,904,lb/acre,953,YEAR,no,https://greenmatrix.digital/cro
 Louisiana,LA,Cotton,2023,872,lb/acre,900,YEAR,no,https://greenmatrix.digital/crop/la/cotton/
 Louisiana,LA,Cotton,2024,1070,lb/acre,892,YEAR,no,https://greenmatrix.digital/crop/la/cotton/
 Louisiana,LA,Cotton,2025,1350,lb/acre,852,YEAR,no,https://greenmatrix.digital/crop/la/cotton/
-Louisiana,LA,Cotton,2026,1135,lb/acre,775,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/la/cotton/
+Louisiana,LA,Cotton,2026,1135,lb/acre,743,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/la/cotton/
 Louisiana,LA,Soybeans,2020,53,bu/acre,51,YEAR,no,https://greenmatrix.digital/crop/la/soybeans/
 Louisiana,LA,Soybeans,2021,52,bu/acre,51.7,YEAR,no,https://greenmatrix.digital/crop/la/soybeans/
 Louisiana,LA,Soybeans,2022,47,bu/acre,49.6,YEAR,no,https://greenmatrix.digital/crop/la/soybeans/
@@ -326,7 +326,7 @@ Missouri,MO,Cotton,2022,1240,lb/acre,953,YEAR,no,https://greenmatrix.digital/cro
 Missouri,MO,Cotton,2023,1361,lb/acre,900,YEAR,no,https://greenmatrix.digital/crop/mo/cotton/
 Missouri,MO,Cotton,2024,1320,lb/acre,892,YEAR,no,https://greenmatrix.digital/crop/mo/cotton/
 Missouri,MO,Cotton,2025,1084,lb/acre,852,YEAR,no,https://greenmatrix.digital/crop/mo/cotton/
-Missouri,MO,Cotton,2026,1338,lb/acre,775,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/mo/cotton/
+Missouri,MO,Cotton,2026,1306,lb/acre,743,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/mo/cotton/
 Missouri,MO,Soybeans,2020,51,bu/acre,51,YEAR,no,https://greenmatrix.digital/crop/mo/soybeans/
 Missouri,MO,Soybeans,2021,49,bu/acre,51.7,YEAR,no,https://greenmatrix.digital/crop/mo/soybeans/
 Missouri,MO,Soybeans,2022,45.5,bu/acre,49.6,YEAR,no,https://greenmatrix.digital/crop/mo/soybeans/
@@ -354,7 +354,7 @@ Mississippi,MS,Cotton,2022,1084,lb/acre,953,YEAR,no,https://greenmatrix.digital/
 Mississippi,MS,Cotton,2023,1083,lb/acre,900,YEAR,no,https://greenmatrix.digital/crop/ms/cotton/
 Mississippi,MS,Cotton,2024,1157,lb/acre,892,YEAR,no,https://greenmatrix.digital/crop/ms/cotton/
 Mississippi,MS,Cotton,2025,1167,lb/acre,852,YEAR,no,https://greenmatrix.digital/crop/ms/cotton/
-Mississippi,MS,Cotton,2026,1149,lb/acre,775,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/ms/cotton/
+Mississippi,MS,Cotton,2026,1149,lb/acre,743,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/ms/cotton/
 Mississippi,MS,Soybeans,2020,54,bu/acre,51,YEAR,no,https://greenmatrix.digital/crop/ms/soybeans/
 Mississippi,MS,Soybeans,2021,54,bu/acre,51.7,YEAR,no,https://greenmatrix.digital/crop/ms/soybeans/
 Mississippi,MS,Soybeans,2022,54,bu/acre,49.6,YEAR,no,https://greenmatrix.digital/crop/ms/soybeans/
@@ -395,7 +395,7 @@ North Carolina,NC,Cotton,2022,1049,lb/acre,953,YEAR,no,https://greenmatrix.digit
 North Carolina,NC,Cotton,2023,933,lb/acre,900,YEAR,no,https://greenmatrix.digital/crop/nc/cotton/
 North Carolina,NC,Cotton,2024,940,lb/acre,892,YEAR,no,https://greenmatrix.digital/crop/nc/cotton/
 North Carolina,NC,Cotton,2025,1115,lb/acre,852,YEAR,no,https://greenmatrix.digital/crop/nc/cotton/
-North Carolina,NC,Cotton,2026,1101,lb/acre,775,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/nc/cotton/
+North Carolina,NC,Cotton,2026,1031,lb/acre,743,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/nc/cotton/
 North Carolina,NC,Soybeans,2020,38,bu/acre,51,YEAR,no,https://greenmatrix.digital/crop/nc/soybeans/
 North Carolina,NC,Soybeans,2021,40,bu/acre,51.7,YEAR,no,https://greenmatrix.digital/crop/nc/soybeans/
 North Carolina,NC,Soybeans,2022,38.5,bu/acre,49.6,YEAR,no,https://greenmatrix.digital/crop/nc/soybeans/
@@ -531,7 +531,7 @@ Oklahoma,OK,Cotton,2022,663,lb/acre,953,YEAR,no,https://greenmatrix.digital/crop
 Oklahoma,OK,Cotton,2023,560,lb/acre,900,YEAR,no,https://greenmatrix.digital/crop/ok/cotton/
 Oklahoma,OK,Cotton,2024,701,lb/acre,892,YEAR,no,https://greenmatrix.digital/crop/ok/cotton/
 Oklahoma,OK,Cotton,2025,912,lb/acre,852,YEAR,no,https://greenmatrix.digital/crop/ok/cotton/
-Oklahoma,OK,Cotton,2026,300,lb/acre,775,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/ok/cotton/
+Oklahoma,OK,Cotton,2026,360,lb/acre,743,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/ok/cotton/
 Oklahoma,OK,Sorghum,2020,45,bu/acre,73.2,YEAR,no,https://greenmatrix.digital/crop/ok/sorghum/
 Oklahoma,OK,Sorghum,2021,54,bu/acre,69,YEAR,no,https://greenmatrix.digital/crop/ok/sorghum/
 Oklahoma,OK,Sorghum,2022,24,bu/acre,41.1,YEAR,no,https://greenmatrix.digital/crop/ok/sorghum/
@@ -628,7 +628,7 @@ Tennessee,TN,Cotton,2022,1053,lb/acre,953,YEAR,no,https://greenmatrix.digital/cr
 Tennessee,TN,Cotton,2023,1250,lb/acre,900,YEAR,no,https://greenmatrix.digital/crop/tn/cotton/
 Tennessee,TN,Cotton,2024,1052,lb/acre,892,YEAR,no,https://greenmatrix.digital/crop/tn/cotton/
 Tennessee,TN,Cotton,2025,889,lb/acre,852,YEAR,no,https://greenmatrix.digital/crop/tn/cotton/
-Tennessee,TN,Cotton,2026,1137,lb/acre,775,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/tn/cotton/
+Tennessee,TN,Cotton,2026,1238,lb/acre,743,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/tn/cotton/
 Tennessee,TN,Soybeans,2020,50,bu/acre,51,YEAR,no,https://greenmatrix.digital/crop/tn/soybeans/
 Tennessee,TN,Soybeans,2021,50,bu/acre,51.7,YEAR,no,https://greenmatrix.digital/crop/tn/soybeans/
 Tennessee,TN,Soybeans,2022,48,bu/acre,49.6,YEAR,no,https://greenmatrix.digital/crop/tn/soybeans/
@@ -656,7 +656,7 @@ Texas,TX,Cotton,2022,734,lb/acre,953,YEAR,no,https://greenmatrix.digital/crop/tx
 Texas,TX,Cotton,2023,618,lb/acre,900,YEAR,no,https://greenmatrix.digital/crop/tx/cotton/
 Texas,TX,Cotton,2024,669,lb/acre,892,YEAR,no,https://greenmatrix.digital/crop/tx/cotton/
 Texas,TX,Cotton,2025,629,lb/acre,852,YEAR,no,https://greenmatrix.digital/crop/tx/cotton/
-Texas,TX,Cotton,2026,507,lb/acre,775,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/tx/cotton/
+Texas,TX,Cotton,2026,458,lb/acre,743,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/tx/cotton/
 Texas,TX,Sorghum,2020,63,bu/acre,73.2,YEAR,no,https://greenmatrix.digital/crop/tx/sorghum/
 Texas,TX,Sorghum,2021,61,bu/acre,69,YEAR,no,https://greenmatrix.digital/crop/tx/sorghum/
 Texas,TX,Sorghum,2022,53,bu/acre,41.1,YEAR,no,https://greenmatrix.digital/crop/tx/sorghum/
@@ -691,7 +691,7 @@ Virginia,VA,Cotton,2022,1131,lb/acre,953,YEAR,no,https://greenmatrix.digital/cro
 Virginia,VA,Cotton,2023,1122,lb/acre,900,YEAR,no,https://greenmatrix.digital/crop/va/cotton/
 Virginia,VA,Cotton,2024,1136,lb/acre,892,YEAR,no,https://greenmatrix.digital/crop/va/cotton/
 Virginia,VA,Cotton,2025,1127,lb/acre,852,YEAR,no,https://greenmatrix.digital/crop/va/cotton/
-Virginia,VA,Cotton,2026,1038,lb/acre,775,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/va/cotton/
+Virginia,VA,Cotton,2026,1168,lb/acre,743,YEAR - NOV FORECAST,yes,https://greenmatrix.digital/crop/va/cotton/
 Virginia,VA,Soybeans,2020,42,bu/acre,51,YEAR,no,https://greenmatrix.digital/crop/va/soybeans/
 Virginia,VA,Soybeans,2021,46,bu/acre,51.7,YEAR,no,https://greenmatrix.digital/crop/va/soybeans/
 Virginia,VA,Soybeans,2022,41,bu/acre,49.6,YEAR,no,https://greenmatrix.digital/crop/va/soybeans/
